@@ -45,3 +45,12 @@ npm start
 ```
 
 Once it starts (it will take a while), visit http://localhost:8601. You can make changes in the code in any of the repositories and they should be automatically recompiled.
+
+Building for production
+
+```bash
+# TODO: this works in mac os, linux, not windows
+NODE_ENV=production npm run build
+```
+
+The build output is in the `build` folder.
