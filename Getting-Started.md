@@ -2,45 +2,42 @@ These are the instructions for setting up the TurboWarp development environment 
 
 If you just want to use TurboWarp, just visit https://turbowarp.github.io/. You don't need to follow these instructions.
 
-Make a folder for TurboWarp -- there's going to be a lot of repositories. It will be quite big (my setup is more than 3GB) so make sure you have enough space and aren't on a metered connection. It will take a while to download.
+Make a folder for TurboWarp -- there's going to be a lot of repositories. It will be quite big (more than 3GB) so make sure you have enough space and aren't on a metered connection. It will take a while to download.
 
 Clone all the repositories:
 
-```
+```bash
 git clone https://github.com/TurboWarp/scratch-gui
 git clone https://github.com/TurboWarp/scratch-vm
 git clone https://github.com/TurboWarp/scratch-render
 ```
 
-Install dependencies
+Setup the repositories
 
-```
-cd scratch-gui
-npm ci
-cd ..
+```bash
 cd scratch-vm
+# `ci` is faster than `install` and will save you from the headache of having merge conflicts in package-lock.json
 npm ci
+npm link
 cd ..
+
 cd scratch-render
-npm ci
-cd ..
-```
-
-Perform linking
-
-```
-cd scratch-vm
+# scratch-render doesn't have a package-lock.json for some reason, so use `install`
+npm install
 npm link
 cd ..
-cd scatch-render
-npm link
-cd ..
-```
 
-Link them to your scratch-gui
-
-```
 cd scratch-gui
+npm ci
 npm link scratch-vm
 npm link scratch-render
+```
+
+You will likely see lots of warnings about deprecated dependencies and security vulnerabilities. This is normal. Talk to upstream about it if you have concerns.
+
+Running the development server
+
+```bash
+# in the `scratch-gui` folder
+npm start
 ```
