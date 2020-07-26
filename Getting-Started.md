@@ -51,9 +51,11 @@ Building for production
 ```bash
 # mac, linux
 NODE_ENV=production npm run build
+
 # windows command prompt (untested)
 set NODE_ENV=production
 npm run build
+
 # windows powershell (untested)
 $env:NODE_ENV="production"
 npm run build
