@@ -1,6 +1,6 @@
 These are the instructions for setting up the TurboWarp development environment on your own computer.
 
-Make a folder for TurboWarp -- there's going to be a lot of repositories. It will be quite big (possibly gigabytes) so make sure you have enough space and aren't on a metered connection.
+Make a folder for TurboWarp -- there's going to be a lot of repositories. It will be quite big (my setup is 4GB) so make sure you have enough space and aren't on a metered connection.
 
 Clone all the repositories:
 
