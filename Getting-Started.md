@@ -49,8 +49,14 @@ Once it starts (it will take a while), visit http://localhost:8601. You can make
 Building for production
 
 ```bash
-# TODO: this works in mac os, linux, not windows
+# mac, linux
 NODE_ENV=production npm run build
+# windows command prompt (untested)
+set NODE_ENV=production
+npm run build
+# windows powershell (untested)
+$env:NODE_ENV="production"
+npm run build
 ```
 
 The build output is in the `build` folder.
