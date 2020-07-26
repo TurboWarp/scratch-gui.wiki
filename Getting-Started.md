@@ -7,6 +7,7 @@ Make a folder for TurboWarp -- there's going to be a lot of repositories. It wil
 Clone all the repositories:
 
 ```bash
+# if you intend to modify the code and submit a PR, make a fork in GitHub and clone that repository instead
 git clone https://github.com/TurboWarp/scratch-gui
 git clone https://github.com/TurboWarp/scratch-vm
 git clone https://github.com/TurboWarp/scratch-render
@@ -41,3 +42,5 @@ Running the development server
 # in the `scratch-gui` folder
 npm start
 ```
+
+Once it starts (it will take a while), visit http://localhost:8601. You can make changes in the code in any of the repositories and they should be automatically 
