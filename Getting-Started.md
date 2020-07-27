@@ -35,7 +35,7 @@ npm link scratch-vm
 npm link scratch-render
 ```
 
-You will likely see lots of warnings about deprecated dependencies and security vulnerabilities. This is normal. Talk to upstream about it if you have concerns.
+You will likely see lots of warnings about deprecated dependencies and security vulnerabilities. This is normal. We let upstream handle all dependency management, so talk to upstream about it if this concerns you.
 
 **Running the development server**
 
