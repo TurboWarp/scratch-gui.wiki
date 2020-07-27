@@ -4,7 +4,7 @@ If you just want to use TurboWarp, visit https://turbowarp.github.io/. You don't
 
 Make a folder for TurboWarp -- there's going to be a lot of repositories. It will be quite big (over 1GB) so make sure you have enough space and aren't on a metered connection. It may take a while to download.
 
-Clone all the repositories:
+**Clone all the repositories:**
 
 ```bash
 # if you intend to modify the code and submit a PR, make a fork in GitHub and clone that repository instead
@@ -13,7 +13,7 @@ git clone https://github.com/TurboWarp/scratch-vm
 git clone https://github.com/TurboWarp/scratch-render
 ```
 
-Setup the repositories
+**Setup the repositories**
 
 ```bash
 cd scratch-vm
@@ -37,7 +37,7 @@ npm link scratch-render
 
 You will likely see lots of warnings about deprecated dependencies and security vulnerabilities. This is normal. Talk to upstream about it if you have concerns.
 
-Running the development server
+**Running the development server**
 
 ```bash
 # in the `scratch-gui` folder
@@ -46,7 +46,9 @@ npm start
 
 Once it starts (it will take a while), visit http://localhost:8601. You can make changes in the code in any of the repositories and they should be automatically recompiled.
 
-Building for production
+**Building an optimized production version**
+
+When deploying TurboWarp to a website, you should enable production mode. This will result in faster execution and a greatly reduced file size.
 
 ```bash
 # mac, linux
