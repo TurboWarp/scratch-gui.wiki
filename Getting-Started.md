@@ -51,6 +51,8 @@ Once it starts (it will take a while), visit http://localhost:8601. You can make
 When deploying TurboWarp to a website, you should enable production mode. This will result in faster execution and a greatly reduced file size.
 
 ```bash
+# in the `scratch-gui` folder
+
 # mac, linux
 NODE_ENV=production npm run build
 
