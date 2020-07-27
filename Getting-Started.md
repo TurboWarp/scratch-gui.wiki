@@ -1,8 +1,8 @@
 These are the instructions for setting up the TurboWarp development environment on your own computer.
 
-*Eventually this process will be a bit more streamlined, but not yet.*
-
 If you just want to use TurboWarp, visit https://turbowarp.github.io/. You don't need to follow these instructions.
+
+*Eventually this process will be a bit more streamlined, but not yet.*
 
 Make a folder for TurboWarp -- there's going to be a lot of repositories. It will be quite big (over 1GB) so make sure you have enough space and aren't on a metered connection. It may take a while to download.
 
