@@ -4,7 +4,7 @@ If you just want to use TurboWarp, visit https://turbowarp.github.io/. You don't
 
 *Eventually this process will be a bit more streamlined, but not yet.*
 
-Make a folder for TurboWarp -- there's going to be a lot of repositories. It will be quite big (over 1GB) so make sure you have enough space and aren't on a metered connection. It may take a while to download.
+Make a folder for TurboWarp -- there's going to be a lot of repositories. It will be quite big (over 1GB) so make sure you have enough space and aren't on a metered connection. It may take a while to download. Now open a terminal in that folder. We will be running many commands.
 
 **Clone all the repositories:**
 
