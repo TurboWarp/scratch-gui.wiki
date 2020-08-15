@@ -35,6 +35,8 @@ cd scratch-gui
 npm ci
 npm link scratch-vm
 npm link scratch-render
+# not sure why this is needed, but builds can fail if you don't do this.
+mkdir static
 ```
 
 You will likely see lots of warnings about deprecated dependencies and security vulnerabilities. This is normal. We let upstream handle all dependency management, so talk to upstream about it if this concerns you.
