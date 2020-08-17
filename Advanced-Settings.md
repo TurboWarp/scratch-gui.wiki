@@ -1,3 +1,5 @@
+**Where did the other options (60 FPS, Username, etc. go?** They moved to the "Edit" menu, where the Turbo Mode setting was already located.
+
 ## High Quality Pen
 
 High Quality Pen makes pen drawings look smoother.
