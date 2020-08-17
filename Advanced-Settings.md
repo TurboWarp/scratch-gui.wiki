@@ -1,4 +1,4 @@
-## Where did the other options (60 FPS, Username, etc.) go?**
+## Where did the other options (60 FPS, Username, etc.) go?
 
 They moved to the "Edit" menu. The Turbo Mode toggler was already located there.
 
