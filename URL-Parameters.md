@@ -14,10 +14,10 @@ https://turbowarp.xyz/?60fps#15832807
 
 Use the `username` parameter. It needs a value:
 
-https://turbowarp.xyz/?username=AbcEjfj#12785898
+https://turbowarp.xyz/?username=ExampleUsername#12785898
 
 ## Using Multiple Options
 
 Separate multiple options with an `&`:
 
-https://turbowarp.xyz/?60fps&username=AbcEjfj#12785898
+https://turbowarp.xyz/?60fps&username=ExampleUsername#12785898
