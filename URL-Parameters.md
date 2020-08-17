@@ -1,6 +1,8 @@
 **Draft, doesn't work yet**
 
-It's possible to control some TurboWarp settings from the URL. You do this by putting a `?` followed by various keywords and values. Sometimes the value is optional. These parameters must go before the # followed by the project ID. (As long as you follow the examples it's hard to mess up)
+It's possible to control some TurboWarp settings from the URL. You do this by putting a `?` followed by various options described below. These parameters must go before the project ID.
+
+Just follow the examples and you won't mess it up.
 
 ## 60 FPS Mode
 
@@ -13,3 +15,9 @@ https://turbowarp.xyz/?60fps#15832807
 Use the `username` parameter. It needs a value:
 
 https://turbowarp.xyz/?username=AbcEjfj#12785898
+
+## Using Multiple Options
+
+Separate multiple options with an `&`:
+
+https://turbowarp.xyz/?60fps&username=AbcEjfj#12785898
