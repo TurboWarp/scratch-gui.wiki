@@ -6,7 +6,7 @@ This isn't related the the question, but you can Alt+Click the green flag to qui
 
 ## High Quality Pen
 
-High Quality Pen makes pen drawings look smoother.
+High Quality Pen makes pen drawings look smoother when in fullscreen mode.
 
 This is in beta and has some problems. Read the warning that you get when enabling this feature.
 
