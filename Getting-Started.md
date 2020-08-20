@@ -1,6 +1,6 @@
 These are the instructions for setting up the TurboWarp development environment on your own computer.
 
-If you just want to use TurboWarp, visit https://turbowarp.xyz/. You don't need to follow these instructions.
+If you just want to use TurboWarp, visit https://turbowarp.org/. You don't need to follow these instructions.
 
 *Eventually this process will be a bit more streamlined, but not yet.*
 
