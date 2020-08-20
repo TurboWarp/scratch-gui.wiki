@@ -12,7 +12,9 @@ This is in beta and has some problems. Read the warning that you get when enabli
 
 ## Cloud Variables
 
-TurboWarp supports cloud variables. This server is only used by TurboWarp and not by Scratch.
+TurboWarp supports cloud variables by default. This server is only used by TurboWarp and not by Scratch.
+
+This setting lets you explicitly disable this feature.
 
 Cloud Variables are permanently disabled (until reload) when the editor is opened.
 
