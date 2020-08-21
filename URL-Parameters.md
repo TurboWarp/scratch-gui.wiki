@@ -2,20 +2,28 @@ It's possible to control some TurboWarp settings from the URL. You do this by pu
 
 Just follow the examples and you won't mess it up.
 
-## 60 FPS Mode
+## Combining Options
 
-Use the `60fps` parameter. No value is needed:
+Separate each option with an `&`, for example:
+
+https://turbowarp.org/?60fps&username=ExampleUsername#12785898
+
+## `60fps`
+
+The `60fps` option can be set to enable 60 FPS mode. The value is not read.
 
 https://turbowarp.org/?60fps#15832807
 
-## Username
+## `username`
 
-Use the `username` parameter. It needs a value:
+The `username` option controls the initial value of the username block.
 
 https://turbowarp.org/?username=ExampleUsername#12785898
 
-## Using Multiple Options
+## `cloudhost` (available soon)
 
-Separate multiple options with an `&`:
+The `cloudhost` option lets you change the cloud variable server that TurboWarp will connect to, for example:
 
-https://turbowarp.org/?60fps&username=ExampleUsername#12785898
+https://turbowarp.org/?cloudhost=wss://clouddata.turbowarp.org#12785898
+
+Inclusion of `ws://` or `wss://` is optional.
