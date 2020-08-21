@@ -20,7 +20,7 @@ The `username` option controls the initial value of the username block.
 
 https://turbowarp.org/?username=ExampleUsername#12785898
 
-## `cloudhost` (available soon)
+## `cloudhost`
 
 The `cloudhost` option lets you change the cloud variable server that TurboWarp will connect to, for example:
 
