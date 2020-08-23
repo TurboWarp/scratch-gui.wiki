@@ -20,6 +20,12 @@ The `username` option controls the initial value of the username block.
 
 https://turbowarp.org/?username=ExampleUsername#12785898
 
+## `hqpen` (SOON)
+
+The `hqpen` option can be set to enable High Quality Pen by default. The value is not read.
+
+https://turbowarp.org/?hqpen#313431210
+
 ## `cloud_host`
 
 The `cloud_host` option lets you change the cloud variable server that TurboWarp will connect to, for example:
