@@ -29,4 +29,4 @@ This turns off the TurboWarp compiler. This is useful when debugging bugs in the
 
 Stuck checking makes scripts check to see if they are stuck in an infinite loop, and run at a low FPS (~2 fps) instead of getting completely stuck.
 
-This has a performance impact (~25%), which is why it's not enabled by default.
+This has a performance impact (at least ~25%, sometimes as much of 3x slower), which is why it's not enabled by default.
