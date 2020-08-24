@@ -10,7 +10,7 @@ https://turbowarp.org/?60fps&username=ExampleUsername#12785898
 
 ## `60fps`
 
-The `60fps` option can be set to enable 60 FPS mode. The value is not read.
+The `60fps` option can be set to any value to enable 60 FPS mode.
 
 https://turbowarp.org/?60fps#15832807
 
@@ -22,7 +22,7 @@ https://turbowarp.org/?username=ExampleUsername#12785898
 
 ## `hqpen`
 
-The `hqpen` option can be set to enable High Quality Pen by default. The value is not read.
+The `hqpen` option can be set to any value to enable High Quality Pen by default.
 
 https://turbowarp.org/?hqpen#313431210
 
