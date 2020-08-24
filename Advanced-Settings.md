@@ -6,7 +6,7 @@ This isn't related the the question, but you can Alt+Click the green flag to qui
 
 ## High Quality Pen
 
-High Quality Pen makes pen drawings look smoother when in fullscreen mode.
+High Quality Pen makes the pen layer's resolution scale to your device instead of being stuck at 480x360. This is especially noticeable on "Retina" or "High DPI" screens or in fullscreen mode.
 
 Note that:
 
