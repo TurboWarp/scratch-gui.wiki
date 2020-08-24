@@ -11,7 +11,7 @@ High Quality Pen makes the pen layer's resolution scale to your device instead o
 Note that:
 
  - this may affect performance
- - this may make some projects (especially those use tiled stamps) look worse
+ - this may make some projects (especially those use tiled stamps or precise pen) look worse
 
 ## Cloud Variables
 
