@@ -15,6 +15,8 @@ Note that:
 
 ## Cloud Variables
 
+*NOTE: This option is likely going to be removed at some point, as you can already disable cloud variables by opening the editor, just like in Scratch. If you think having an option for this is important, then please voice for opinion before it's removed.*
+
 TurboWarp supports cloud variables by default. This server is only used by TurboWarp and not by Scratch.
 
 This setting lets you explicitly disable this feature.
