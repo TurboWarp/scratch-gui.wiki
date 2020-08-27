@@ -13,6 +13,8 @@ Note that:
  - this may affect performance
  - this may make some projects (especially those use tiled stamps or precise pen) look worse
 
+This can be controlled with a [URL parameter](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters#hqpen).
+
 ## Cloud Variables
 
 *NOTE: This option is likely going to be removed at some point, as you can already disable cloud variables by opening the editor, just like in Scratch. If you think having an option for this is important, then please voice for opinion before it's removed. Cloud variables are already the default and do not need to be manually enabled.*
