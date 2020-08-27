@@ -17,7 +17,7 @@ This can be controlled with a [URL parameter](https://github.com/TurboWarp/scrat
 
 ## Cloud Variables
 
-*NOTE: This option is likely going to be removed at some point, as you can already disable cloud variables by opening the editor, just like in Scratch. If you think having an option for this is important, then please voice for opinion before it's removed. Cloud variables are already the default and do not need to be manually enabled.*
+*NOTE: This option is likely going to be removed at some point, as you can already disable cloud variables by opening the editor, just like in Scratch. If you think having an option for this is important, then please [voice your opinion](https://scratch.mit.edu/users/GarboMuffin/#comments) before it's removed.*
 
 TurboWarp supports cloud variables by default. This server is only used by TurboWarp and not by Scratch.
 
