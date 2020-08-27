@@ -22,7 +22,7 @@ https://turbowarp.org/?username=ExampleUsername#12785898
 
 ## `hqpen`
 
-The `hqpen` option can be set to any value to enable High Quality Pen by default.
+The `hqpen` option can be set to any value to enable [High Quality Pen](https://github.com/TurboWarp/scratch-gui/wiki/Advanced-Settings#high-quality-pen) by default.
 
 https://turbowarp.org/?hqpen#313431210
 
