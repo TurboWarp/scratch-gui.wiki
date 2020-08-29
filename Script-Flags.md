@@ -1,0 +1,19 @@
+WIP - NOT READY
+
+TurboWarp lets you control how your scripts are compiled through "Script Flags". These are comments attached to the hat block of a script that start with `tw`.
+
+This is what they look like:
+
+![tw stuck](https://user-images.githubusercontent.com/33787854/91641365-6d61d000-e9e9-11ea-820e-5a53b2d5d76a.png)
+
+ - The comment *must* start with `tw` followed by a space.
+ - Right now, the `tw` *must* be the first line of the comment.
+ - It *must* be attached to the hat block of a script, for example "when green flag clicked" or "define procedure"
+
+## `tw stuck`
+
+Adding this comment to a script will make it use stuck checking regardless of whether the stuck checking global option is enabled or not.
+
+## `tw nocompile`
+
+Adding this comment to a script will cause it to not be compiled.
