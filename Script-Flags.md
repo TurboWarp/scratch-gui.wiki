@@ -1,5 +1,3 @@
-WIP - NOT READY
-
 TurboWarp lets you control how your scripts are compiled through "Script Flags". These are comments attached to the hat block of a script that start with `tw`.
 
 This is what they look like:
