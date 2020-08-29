@@ -6,7 +6,7 @@ This is what they look like:
 
  - The comment *must* start with `tw` followed by a space.
  - Right now, the `tw` *must* be the first line of the comment.
- - It *must* be attached to the hat block of a script, for example "when green flag clicked" or "define procedure"
+ - It *must* be attached to the hat block of a script, for example "when green flag clicked" or "define procedure". Adding it to the first block in the script or any other block in the script will not work.
 
 ## `tw stuck`
 
@@ -15,3 +15,5 @@ Adding this comment to a script will make it use stuck checking regardless of wh
 ## `tw nocompile`
 
 Adding this comment to a script will cause it to not be compiled.
+
+When one procedure used by a script cannot be compiled, the entire script will not be compiled.
