@@ -6,6 +6,13 @@ If you just want to use TurboWarp, visit https://turbowarp.org/. You don't need 
 
 Make a folder for TurboWarp -- there's going to be a lot of repositories. It will be quite big (over 1GB) so make sure you have enough space and aren't on a metered connection. It may take a while to download. Now open a terminal in that folder. We will be running many commands.
 
+**Dependencies**
+
+Make sure you have these installed:
+
+ - [Git](https://git-scm.com)
+ - [Node.js](https://nodejs.org/en/)
+
 **Clone all the repositories:**
 
 ```bash
