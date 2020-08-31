@@ -13,6 +13,8 @@ Make sure you have these installed:
  - [Git](https://git-scm.com)
  - [Node.js](https://nodejs.org/en/)
 
+You might have to restart your terminal or computer for them to be fully installed.
+
 **Clone all the repositories:**
 
 ```bash
