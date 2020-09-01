@@ -6,6 +6,7 @@ This is what they look like:
 
  - The comment does not need to be on the first line, but it does need to be on its *own* line. That means pressing enter to push it onto its own line, not just relying on the comment to wrap text around (if unsure, resize the comment a few times and make sure it always stays on its own line)
  - The comment *must* be attached to the hat block of a script, for example "when green flag clicked" or "define procedure". Adding it to the first block in the script or any other block in the script will not work.
+ - This is case sensitive.
 
 ## `tw stuck`
 
