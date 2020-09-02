@@ -1,4 +1,6 @@
-Here's the code to embed TurboWarp:
+Embedding TurboWarp is pretty very similar to how you embed Scratch 3.
+
+Here's the code to do it:
 
 ```html
 <iframe src="https://turbowarp.org/embed.html#414716080" width="485" height="402" allowtransparency="true" frameborder="0" scrolling="no" allowfullscreen></iframe>
