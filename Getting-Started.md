@@ -40,8 +40,6 @@ npm link
 cd ..
 
 cd scratch-gui
-# not sure why this is needed, but builds can fail if you don't do this.
-mkdir static
 # `ci` is faster than `install` and will save you from the headache of having merge conflicts in package-lock.json
 npm ci
 npm link scratch-vm
