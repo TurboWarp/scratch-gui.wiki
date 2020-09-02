@@ -6,3 +6,5 @@ Here's the code to embed TurboWarp:
 
  - Replace `414716080` with the ID of your project.
  - Change width and height to match your needs.
+
+All [URL Parameters](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters) are still available. Again, just make sure the `#<PROJECT_ID>` is the last part of the URL.
