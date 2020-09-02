@@ -32,4 +32,4 @@ The `cloud_host` option lets you change the cloud variable server that TurboWarp
 
 https://turbowarp.org/?cloud_host=wss://clouddata.turbowarp.org#12785898
 
-Inclusion of `ws://` or `wss://` is optional but recommended. `wss://clouddata.turbowarp.org` is the default cloud data server used by TurboWarp, so this example doesn't actually change anything.
+Inclusion of `ws://` or `wss://` is optional but recommended. `wss://clouddata.turbowarp.org` is the default cloud data server used by TurboWarp, so this example doesn't actually change anything. Keep in mind that because TurboWarp uses HTTPS, insecure ws:// servers may not work.
