@@ -39,8 +39,7 @@ cd ..
 
 cd scratch-gui
 npm install
-npm link scratch-vm
-npm link scratch-render
+npm link scratch-vm scratch-render
 ```
 
 You will likely see lots of warnings about deprecated dependencies and security vulnerabilities. This is normal. We let upstream handle all dependency management, so talk to upstream about it if this concerns you.
