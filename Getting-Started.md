@@ -28,20 +28,17 @@ git clone https://github.com/TurboWarp/scratch-render
 
 ```bash
 cd scratch-vm
-# `ci` is faster than `install` and will save you from the headache of having merge conflicts in package-lock.json
-npm ci
+npm install
 npm link
 cd ..
 
 cd scratch-render
-# scratch-render doesn't have a package-lock.json for some reason, so just use `install`
 npm install
 npm link
 cd ..
 
 cd scratch-gui
-# `ci` is faster than `install` and will save you from the headache of having merge conflicts in package-lock.json
-npm ci
+npm install
 npm link scratch-vm
 npm link scratch-render
 ```
