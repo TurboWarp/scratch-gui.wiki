@@ -1,4 +1,4 @@
-Embedding TurboWarp is pretty very similar to how you embed Scratch 3.
+Embedding TurboWarp is very similar to how you embed Scratch 3.
 
 Here's the code to do it:
 
