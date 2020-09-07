@@ -17,3 +17,5 @@ Adding this comment to a script will make it use stuck checking regardless of wh
 Adding this comment to a script will cause it to not be compiled.
 
 When one procedure used by a script cannot be compiled, the entire script will not be compiled.
+
+This is intended as a debugging tool. **If you use this to workaround a compiler bug, please make sure to report the bug so it can get fixed.**
