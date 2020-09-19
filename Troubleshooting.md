@@ -1,3 +1,5 @@
+If TurboWarp is unable to load, here are some steps you should take to try to fix the issue.
+
 # Update your browser
 
 TurboWarp only supports the latest versions of Firefox, Chrome, Edge, and Safari.
