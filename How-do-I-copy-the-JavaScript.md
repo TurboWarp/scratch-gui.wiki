@@ -2,7 +2,7 @@
 
 You can't.
 
-Work on allowing users to **package** TurboWarp is **ongoing**.
+Work on allowing users to **package/HTMLify** TurboWarp is **ongoing**.
 
 ## Long Answer
 
