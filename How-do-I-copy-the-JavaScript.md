@@ -2,7 +2,7 @@
 
 It's complicated, and you shouldn't even if you could.
 
-Work on allowing users to **package/HTMLify** TurboWarp is **ongoing**.
+Work on allowing users to **package/HTMLify** TurboWarp is **ongoing**. It will be ready when it's ready and no sooner.
 
 ## Long Answer
 
