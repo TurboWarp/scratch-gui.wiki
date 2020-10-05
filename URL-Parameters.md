@@ -28,6 +28,12 @@ The `hqpen` option can be used to enable [High Quality Pen](https://github.com/T
 
 https://turbowarp.org/?hqpen#313431210
 
+## `turbo` (soon, not yet)
+
+The `turbo` option can be used to enable Turbo Mode.
+
+https://turbowarp.org/?turbo#15832807
+
 ## `cloud_host`
 
 The `cloud_host` option lets you change the cloud variable server that TurboWarp will connect to, for example:
