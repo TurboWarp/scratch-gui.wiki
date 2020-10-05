@@ -38,7 +38,7 @@ https://turbowarp.org/?turbo#15832807
 
 The `stuck` option can be used to enable Warp Timer/Stuck Checking by default.
 
-https://turbowarp.org/?turbo#15832807
+https://turbowarp.org/?stuck
 
 ## `cloud_host`
 
