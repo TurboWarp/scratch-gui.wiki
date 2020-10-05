@@ -34,12 +34,6 @@ The `turbo` option can be used to enable Turbo Mode by default.
 
 https://turbowarp.org/?turbo#15832807
 
-## `stuck`
-
-The `stuck` option can be used to enable Warp Timer/Stuck Checking by default.
-
-https://turbowarp.org/?stuck
-
 ## `cloud_host`
 
 The `cloud_host` option lets you change the cloud variable server that TurboWarp will connect to, for example:
