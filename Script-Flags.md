@@ -10,7 +10,7 @@ This is what they look like:
 
 ## `tw stuck`
 
-Adding this comment to a script will make it use stuck checking regardless of whether the stuck checking global option is enabled or not.
+Adding this comment to a script will make it use Warp Timer/Stuck Checking regardless of whether the stuck checking global option is enabled or not.
 
 ## `tw nocompile`
 
