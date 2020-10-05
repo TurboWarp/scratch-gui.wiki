@@ -20,6 +20,8 @@ https://turbowarp.org/?60fps#15832807
 
 The `fps` option can be used to control the framerate.
 
+https://turbowarp.org/?fps=60#15832807
+
 ## `username`
 
 The `username` option controls the initial value of the username block.
