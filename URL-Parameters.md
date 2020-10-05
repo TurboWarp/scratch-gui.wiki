@@ -10,15 +10,9 @@ Separate each option with an `&`, for example:
 
 https://turbowarp.org/?60fps&username=ExampleUsername#12785898
 
-## `60fps`
+## `fps`
 
-The `60fps` option can be used to enable 60 FPS mode.
-
-https://turbowarp.org/?60fps#15832807
-
-## `fps` (not available yet, will be soon)
-
-The `fps` option can be used to control the framerate.
+The `fps` option can be used to control the framerate. For example, to enable 60 FPS mode:
 
 https://turbowarp.org/?fps=60#15832807
 
@@ -34,13 +28,13 @@ The `hqpen` option can be used to enable [High Quality Pen](https://github.com/T
 
 https://turbowarp.org/?hqpen#313431210
 
-## `turbo` (not available yet, will be soon)
+## `turbo`
 
 The `turbo` option can be used to enable Turbo Mode by default.
 
 https://turbowarp.org/?turbo#15832807
 
-## `stuck` (not available yet, will be soon)
+## `stuck`
 
 The `stuck` option can be used to enable Warp Timer/Stuck Checking by default.
 
