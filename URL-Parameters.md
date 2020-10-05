@@ -28,9 +28,15 @@ The `hqpen` option can be used to enable [High Quality Pen](https://github.com/T
 
 https://turbowarp.org/?hqpen#313431210
 
-## `turbo` (soon, not yet)
+## `turbo` (not available yet: will be soon)
 
-The `turbo` option can be used to enable Turbo Mode.
+The `turbo` option can be used to enable Turbo Mode by default.
+
+https://turbowarp.org/?turbo#15832807
+
+## `stuck` (not available yet: will be soon)
+
+The `stuck` option can be used to enable Warp Timer/Stuck Checking by default.
 
 https://turbowarp.org/?turbo#15832807
 
