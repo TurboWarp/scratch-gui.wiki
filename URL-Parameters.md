@@ -16,6 +16,10 @@ The `60fps` option can be used to enable 60 FPS mode.
 
 https://turbowarp.org/?60fps#15832807
 
+## `fps` (not available yet, will be soon)
+
+The `fps` option can be used to control the framerate.
+
 ## `username`
 
 The `username` option controls the initial value of the username block.
@@ -28,13 +32,13 @@ The `hqpen` option can be used to enable [High Quality Pen](https://github.com/T
 
 https://turbowarp.org/?hqpen#313431210
 
-## `turbo` (not available yet: will be soon)
+## `turbo` (not available yet, will be soon)
 
 The `turbo` option can be used to enable Turbo Mode by default.
 
 https://turbowarp.org/?turbo#15832807
 
-## `stuck` (not available yet: will be soon)
+## `stuck` (not available yet, will be soon)
 
 The `stuck` option can be used to enable Warp Timer/Stuck Checking by default.
 
