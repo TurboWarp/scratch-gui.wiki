@@ -67,7 +67,7 @@ NODE_ENV=production npm run build
 set NODE_ENV=production
 npm run build
 
-# windows powershell (untested)
+# windows powershell
 $env:NODE_ENV="production"
 npm run build
 ```
