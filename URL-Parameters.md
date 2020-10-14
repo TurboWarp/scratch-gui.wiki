@@ -32,7 +32,7 @@ https://turbowarp.org/?hqpen#313431210
 
 The `turbo` option can be used to enable Turbo Mode by default.
 
-https://turbowarp.org/?turbo#15832807
+https://turbowarp.org/?turbo#15832807 (warning: flashing colors)
 
 ## `cloud_host`
 
