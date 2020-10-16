@@ -6,6 +6,14 @@ Here's the code to do it:
 <iframe src="https://turbowarp.org/embed.html#414716080" width="499" height="416" allowtransparency="true" frameborder="0" scrolling="no" allowfullscreen></iframe>
 ```
 
- - Replace `414716080` with the ID of your project.
- - Change width and height to match your needs.
- - All [URL Parameters](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters) are still available. Again, just make sure the `#<PROJECT_ID>` is the last part of the URL.
+Replace `414716080` with the ID of your project. Change width and height to match your needs.
+
+## URL parameters
+
+All [standard URL Parameters](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters) are still available. Again, just make sure the `#<PROJECT_ID>` is the last part of the URL.
+
+### Autoplay
+
+Embeds also support the `autoplay` parameter, which enables project autoplay when present. For example: https://turbowarp.org/embed.html?autoplay#15832807
+
+Note that audio may not work until the user interacts with the project. This is a restriction imposed by browsers, there is nothing TurboWarp can do to work around this.
