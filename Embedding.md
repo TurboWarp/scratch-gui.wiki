@@ -16,4 +16,4 @@ All [standard URL Parameters](https://github.com/TurboWarp/scratch-gui/wiki/URL-
 
 Embeds also support the `autoplay` parameter, which enables project autoplay when present. For example: https://turbowarp.org/embed.html?autoplay#15832807
 
-Note that audio may not work until the user interacts with the project. This is a restriction imposed by browsers, there is nothing TurboWarp can do to work around this.
+Note that audio may not work until the user interacts with the project (for example, clicking). This is a restriction imposed by browsers, there is nothing TurboWarp can do to work around this.
