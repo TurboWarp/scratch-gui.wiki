@@ -1,12 +1,8 @@
 It's possible to control some TurboWarp settings from the URL. You do this by putting a `?` followed by various options described below.
 
-Just follow the examples and you won't mess it up.
+To combine options, separate each option with an `&`, for example: https://turbowarp.org/443603478?60fps&username=ExampleUsername
 
-## Combining Options
-
-Separate each option with an `&`, for example:
-
-https://turbowarp.org/12785898?60fps&username=ExampleUsername
+To use these in the editor or fullscreen pages, just put the options after the `editor` or `fullscreen`, for example: https://turbowarp.org/15832807/fullscreen?fps=60
 
 ## `fps`
 
