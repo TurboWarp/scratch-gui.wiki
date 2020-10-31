@@ -12,7 +12,7 @@ Note that the project ID is included with a `#` followed by the project ID inste
 
 ## URL parameters
 
-All [standard URL Parameters](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters) are still available. Again, just make sure the `#<PROJECT_ID>` is the last part of the URL.
+All [standard URL Parameters](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters) are still available. They must be put after `embed.html` and before the `#<PROJECT_ID>`, for example: https://turbowarp.org/embed.html?fps=60#15832807
 
 ### Autoplay
 
