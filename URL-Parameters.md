@@ -4,6 +4,8 @@ To combine options, separate each option with an `&`, for example: https://turbo
 
 To use these in the editor or fullscreen pages, just put the options after the `editor` or `fullscreen`, for example: https://turbowarp.org/15832807/fullscreen?fps=60
 
+To use these in the embed see [Embedding](https://github.com/TurboWarp/scratch-gui/wiki/Embedding)
+
 ## `fps`
 
 The `fps` option can be used to control the framerate. For example, to enable 60 FPS mode:
