@@ -39,8 +39,6 @@ scratch-gui does not contain the source code for the renderer or the VM/compiler
 
 ### Getting the VM and renderer
 
-Clone everything:
-
 ```bash
 # if you intend to modify the code and submit a PR, make a fork in GitHub and clone that repository instead
 git clone https://github.com/TurboWarp/scratch-vm
