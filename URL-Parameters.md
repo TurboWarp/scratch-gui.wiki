@@ -1,7 +1,5 @@
 It's possible to control some TurboWarp settings from the URL. You do this by putting a `?` followed by various options described below.
 
-**These parameters must go before the project ID.**
-
 Just follow the examples and you won't mess it up.
 
 ## Combining Options
