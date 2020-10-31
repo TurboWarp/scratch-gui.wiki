@@ -8,6 +8,8 @@ Here's the code to do it:
 
 Replace `414716080` with the ID of your project. Change width and height to match your needs.
 
+Note that the project ID is included with a `#` followed by the project ID instead of being part of the path. **This must be the last part of the URL.**
+
 ## URL parameters
 
 All [standard URL Parameters](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters) are still available. Again, just make sure the `#<PROJECT_ID>` is the last part of the URL.
