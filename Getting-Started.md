@@ -81,6 +81,6 @@ $env:NODE_ENV="production"
 npm run build
 ```
 
-By default TurboWarp uses "filehash" routing, where you get links that look like: https://turbowarp.org/editor.html#123 By setting ROOT=/ and ROUTING_STYLE=wildcard, you can get routes that look like: https://turbowarp.org/123/editor instead. Note that this requires a server that will setup the proper aliases. The webpack development server is setup like this. For product you'd want something more like https://github.com/TurboWarp/turbowarp.org
+By default TurboWarp generates links like https://turbowarp.org/editor.html#123 However, by setting `ROOT=/` and `ROUTING_STYLE=wildcard`, you can get routes like https://turbowarp.org/123/editor instead. Note that this requires a server that will setup the proper aliases. The webpack development server in scratch-gui is setup for this. For production you'd want something more like https://github.com/TurboWarp/turbowarp.org
 
 The build output is in the `build` folder.
