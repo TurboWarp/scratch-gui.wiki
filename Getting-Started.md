@@ -35,9 +35,11 @@ npm start
 
 http://localhost:8601/
 
-scratch-gui does not contain the source code for the renderer or the VM/compiler. These must be gotten separately:
+scratch-gui will load TurboWarp's forks of scratch-vm and scratch-render from GitHub automatically. However, you must obtain these separately if you wish to modify them.
 
 ### Getting the VM and renderer
+
+You do not need to do this if you are only interesting in scratch-gui.
 
 ```bash
 # if you intend to modify the code and submit a PR, make a fork in GitHub and clone that repository instead
