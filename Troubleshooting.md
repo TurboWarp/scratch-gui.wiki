@@ -1,6 +1,6 @@
 If TurboWarp is unable to load, here are some steps you should take to try to fix the issue.
 
-# Wait for it to load
+# It might take a while
 
 TurboWarp has to download a lot of JavaScript code, so it may take a while depending on your internet connection. If your browser's tab icon is still spinning, it's still loading!
 
