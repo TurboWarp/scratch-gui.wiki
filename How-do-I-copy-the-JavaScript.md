@@ -16,4 +16,4 @@ For a project that intends to output readable JavaScript, check out [Leopard](ht
 
 ### I know what I'm doing
 
-You can view the JavaScript code in your browser console. The scripts are logged there when they are compiled.
+You can view the JavaScript code in your browser console. The scripts are logged there when they are compiled. See here for an overview of some of the compiler's internals: https://github.com/TurboWarp/scratch-vm#compiler-overview
