@@ -4,7 +4,7 @@ It's complicated, and you shouldn't even if you could.
 
 Work on allowing users to **package/HTMLify** TurboWarp is **ongoing**: https://garbomuffin.github.io/p3/
 
-Maybe check out [Leopard](https://leopardjs.now.sh/).
+For a project that intends to output readable JavaScript, check out [Leopard](https://leopardjs.now.sh/).
 
 ## Long Answer
 
