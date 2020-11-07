@@ -8,7 +8,7 @@ Here's the code to do it:
 
 Replace `414716080` with the ID of your project. Change width and height to match your needs. The player will automatically resize to fit.
 
-Note that the project ID is included with a `#` followed by the project ID instead of being part of the path. **This must be the last part of the URL.**
+Note that the project ID is included with a `#` followed by the project ID. This is different from the other pages where it is part of the path. **This must be the last part of the URL.**
 
 ## URL parameters
 
