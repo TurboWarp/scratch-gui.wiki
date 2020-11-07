@@ -11,6 +11,8 @@ Make sure you have these installed:
 
 You might have to restart your terminal or computer for them to be fully installed.
 
+Also note that Scratch, and by consequence TurboWarp, are *very large* and may take a lot of time, disk space, and bandwidth (gigabytes, plural).
+
 ### Repos
 
 TurboWarp is organized in the same way as Scratch. We fork a few of them to add our changes. Of note to TurboWarp:
