@@ -6,7 +6,7 @@ Here's the code to do it:
 <iframe src="https://turbowarp.org/embed.html#414716080" width="499" height="416" allowtransparency="true" frameborder="0" scrolling="no" allowfullscreen></iframe>
 ```
 
-Replace `414716080` with the ID of your project. Change width and height to match your needs, the player will automatically resize to fit.
+Replace `414716080` with the ID of your project. Change width and height to match your needs. The player will automatically resize to fit.
 
 Note that the project ID is included with a `#` followed by the project ID instead of being part of the path. **This must be the last part of the URL.**
 
