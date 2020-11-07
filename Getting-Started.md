@@ -13,7 +13,7 @@ You might have to restart your terminal or computer for them to be fully install
 
 ### Repos
 
-TurboWarp is organized in the same way as Scratch. Of note to TurboWarp:
+TurboWarp is organized in the same way as Scratch. We fork a few of them to add our changes. Of note to TurboWarp:
 
  - TurboWarp/scratch-gui: the interface for the Scratch player and the TurboWarp website
  - TurboWarp/scratch-vm: the compiler
