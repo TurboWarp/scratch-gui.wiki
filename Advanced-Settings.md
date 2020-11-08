@@ -1,11 +1,3 @@
-**out of date, will be updated soon**
-
-## Where did the other options (60 FPS, Username, etc.) go?
-
-They moved to the "Edit" menu. The Turbo Mode toggler was already located there.
-
-This isn't related the the question, but you can Alt+Click the green flag to quickly toggle 60 FPS mode.
-
 ## High Quality Pen
 
 High Quality Pen makes the pen change resolution to match your screen instead of being stuck at 480x360. This is especially noticeable on "Retina" or "High DPI" screens or in fullscreen mode.
@@ -29,7 +21,7 @@ Cloud Variables are permanently disabled (until reload) when the editor is opene
 
 This turns off the TurboWarp compiler. This is useful when debugging bugs in the compiler or when using the editor to create a project.
 
-## Stuck Checking
+## Warp Timer (Stuck Checking)
 
 Stuck checking makes scripts check to see if they are stuck in a long or infinite loop, and run at a low FPS (~2 fps) instead of getting completely stuck until the loop completes.
 
