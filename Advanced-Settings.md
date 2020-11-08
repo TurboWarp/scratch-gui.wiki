@@ -9,14 +9,6 @@ Note that:
 
 This can be controlled with a [URL parameter](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters#hqpen).
 
-## Cloud Variables
-
-TurboWarp supports cloud variables by default. This server is only used by TurboWarp and not by Scratch.
-
-This setting lets you explicitly disable this feature.
-
-Cloud Variables are permanently disabled (until reload) when the editor is opened.
-
 ## Disable Compiler
 
 This turns off the TurboWarp compiler. This is useful when debugging bugs in the compiler or when using the editor to create a project.
