@@ -30,7 +30,7 @@ The `turbo` option can be used to enable Turbo Mode by default.
 
 https://turbowarp.org/15832807?turbo (warning: flashing colors)
 
-## `stuck` (In staging, not in production yet)
+## `stuck`
 
 The `stuck` option can be used to enable Warp Timer/Stuck Checking by default.
 
