@@ -1,6 +1,4 @@
-Embedding TurboWarp is very similar to how you embed Scratch 3.
-
-Here's the code to do it:
+Embedding TurboWarp is very similar to how you embed Scratch 3:
 
 ```html
 <iframe src="https://turbowarp.org/414716080/embed" width="499" height="416" allowtransparency="true" frameborder="0" scrolling="no" allowfullscreen></iframe>
@@ -10,7 +8,7 @@ Replace `414716080` with the ID of your project. Change width and height to matc
 
 ## URL parameters
 
-All [standard URL Parameters](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters) are still available. They must be put after `embed.html` and before the `#<PROJECT_ID>`, for example: https://turbowarp.org/15832807/embed?fps=60
+All [standard URL Parameters](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters) are still available.
 
 ### Autoplay
 
