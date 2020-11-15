@@ -6,12 +6,14 @@ Embedding TurboWarp is very similar to how you embed Scratch 3:
 
 Replace `414716080` with the ID of your project. Change width and height to match your needs. The player will automatically resize to fit.
 
+Note: In the past, the iframe src looked like more like `https://turbowarp.org/embed#414716080`. These links will continue to work.
+
 ## URL parameters
 
-All [standard URL Parameters](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters) are still available.
+All [standard URL Parameters](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters) are still available, along with some special values exclusive to embeds:
 
-### Autoplay
+### `autoplay`
 
 Embeds also support the `autoplay` parameter, which will automatically hit the green flag when the project is loaded. For example: https://turbowarp.org/15832807/embed?autoplay
 
-Note that audio may not work until the user interacts with the project (for example, clicking). This is a restriction imposed by browsers, there is nothing TurboWarp can do to work around this.
+Note that audio may not work until the user interacts with the project (for example, clicking). This is a restriction imposed by browsers. There is nothing TurboWarp can do to work around this.
