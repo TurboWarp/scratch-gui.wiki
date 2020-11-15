@@ -11,7 +11,7 @@ This can be controlled with a [URL parameter](https://github.com/TurboWarp/scrat
 
 ## Disable Compiler
 
-This turns off the TurboWarp compiler. This is useful when debugging bugs in the compiler or when using the editor to create a project.
+This turns off the TurboWarp compiler. This is only useful when debugging bugs in the compiler or when using the editor to create a project.
 
 ## Warp Timer
 
