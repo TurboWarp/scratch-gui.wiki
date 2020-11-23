@@ -6,6 +6,12 @@ To use these in the editor or fullscreen pages, just put the options after the `
 
 To use these in the embed see [Embedding](https://github.com/TurboWarp/scratch-gui/wiki/Embedding)
 
+## `turbo`
+
+The `turbo` option can be used to enable Turbo Mode by default.
+
+https://turbowarp.org/15832807?turbo (warning: flashing colors)
+
 ## `fps`
 
 The `fps` option can be used to control the framerate. For example, to enable 60 FPS mode:
@@ -18,31 +24,25 @@ The `username` option controls the initial value of the username block.
 
 https://turbowarp.org/443603478?username=ExampleUsername
 
-## `hqpen`
-
-The `hqpen` option can be used to enable [High Quality Pen](https://github.com/TurboWarp/scratch-gui/wiki/Advanced-Settings#high-quality-pen) by default.
-
-https://turbowarp.org/313431210/fullscreen?hqpen
-
-## `turbo`
-
-The `turbo` option can be used to enable Turbo Mode by default.
-
-https://turbowarp.org/15832807?turbo (warning: flashing colors)
-
-## `stuck`
-
-The `stuck` option can be used to enable Warp Timer/Stuck Checking by default.
-
-https://turbowarp.org/446742201?stuck
-
 ## `cloud_host`
 
 The `cloud_host` option lets you change the cloud variable server that TurboWarp will connect to, for example:
 
 https://turbowarp.org/12785898?cloud_host=wss://clouddata.turbowarp.org
 
-Inclusion of `ws://` or `wss://` is optional but recommended. `wss://clouddata.turbowarp.org` is the default cloud data server used by TurboWarp, so this example doesn't actually change anything. Keep in mind that because TurboWarp uses HTTPS, insecure ws:// servers may not work. (localhost is generally exempt from this rule)
+Inclusion of `ws://` or `wss://` is optional but recommended. `wss://clouddata.turbowarp.org` is the default cloud data server used by TurboWarp, so this example doesn't actually change anything. Keep in mind that because TurboWarp uses HTTPS, insecure ws:// servers may not work. (localhost is generally exempt from this rule) Set this to an empty value to disable cloud variables entirely.
+
+## `hqpen`
+
+The `hqpen` option can be used to enable [High Quality Pen](https://github.com/TurboWarp/scratch-gui/wiki/Advanced-Settings#high-quality-pen) by default.
+
+https://turbowarp.org/313431210/fullscreen?hqpen
+
+## `stuck`
+
+The `stuck` option can be used to enable Warp Timer/Stuck Checking by default.
+
+https://turbowarp.org/446742201?stuck
 
 ## `project_url`
 
