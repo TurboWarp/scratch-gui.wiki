@@ -44,6 +44,13 @@ The `stuck` option can be used to enable Warp Timer/Stuck Checking by default.
 
 https://turbowarp.org/446742201?stuck
 
+## `clones`
+
+The `clones` option can be used to control the clone limit. Set this to `Infinity` to disable it.
+
+https://turbowarp.org/?clones=1000
+https://turbowarp.org/?clones=Infinity
+
 ## `project_url`
 
 If specified, TurboWarp will download project data from this URL. Do not use together with a regular project ID.
