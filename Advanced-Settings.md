@@ -13,7 +13,7 @@ This can be controlled with a [URL parameter](https://github.com/TurboWarp/scrat
 
 It turns off the clone limit.
 
-You can control this with a [URL parameter](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters#clones)
+This can be controlled with a [URL parameter](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters#clones).
 
 ## Warp Timer
 
