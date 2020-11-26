@@ -29,7 +29,7 @@ This can be controlled with a [URL parameter](https://github.com/TurboWarp/scrat
 
 (Previously called "Stuck Checking")
 
-Warp timer makes scripts check to see if they are stuck in a long or infinite loop, and run at a low framerate (~2 fps) instead of getting completely stuck until the loop completes. The easiest way to demonstrate this is with a project like https://turbowarp.org/446742201. Compare what happens with the warp timer enabled and disabled.
+Warp timer makes scripts check to see if they are stuck in a long or infinite loop, and run at a low framerate (~2 fps) instead of getting completely stuck until the loop completes (if the loop ever finishes). The easiest way to demonstrate this is with a project like https://turbowarp.org/446742201. Compare what happens with the warp timer enabled and disabled.
 
 This has a performance impact (up to 3x slower in some cases), which is why it's not enabled by default.
 
