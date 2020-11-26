@@ -1,11 +1,21 @@
 ## High Quality Pen
 
-High Quality Pen makes the pen change resolution to match your screen instead of being stuck at 480x360. This is especially noticeable on "Retina" or "High DPI" screens or in fullscreen mode.
+High Quality Pen makes the pen change resolution to match the size it's displayed at rather than being stuck at 480x360.
 
-Note that:
+<table>
+<tr>
+<th>Before</th>
+<th>After</th>
+</tr>
+<tr>
+<td><img src="https://user-images.githubusercontent.com/33787854/100396272-314f0300-300a-11eb-851c-7a982a2fb0a3.png" height="457" width="457" height="425"></td>
+<td><img src="https://user-images.githubusercontent.com/33787854/100396476-c2be7500-300a-11eb-837b-a12050c243c9.png" height="457" width="457" height="425"></td>
+</tr>
+</table>
 
- - this may affect performance
- - this may make some projects (especially those use tiled stamps or precise pen) look worse
+Project pictured: https://scratch.mit.edu/projects/437594584/ with seed 803258.
+
+Note that this may affect performance and it may make some projects (especially those use tiled stamps or precise pen) look worse.
 
 This can be controlled with a [URL parameter](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters#hqpen).
 
