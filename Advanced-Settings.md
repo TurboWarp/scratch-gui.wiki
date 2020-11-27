@@ -4,8 +4,8 @@ High Quality Pen makes the pen change resolution to match the size it's displaye
 
 <table>
 <tr>
-<th>Before</th>
-<th>After</th>
+<th>High Quality Pen Off</th>
+<th>High Quality Pen On</th>
 </tr>
 <tr>
 <td><img src="https://user-images.githubusercontent.com/33787854/100396272-314f0300-300a-11eb-851c-7a982a2fb0a3.png" height="457" width="457" height="425"></td>
