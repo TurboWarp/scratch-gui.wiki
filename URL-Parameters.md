@@ -2,7 +2,7 @@ It's possible to control some TurboWarp settings from the URL. You do this by pu
 
 To combine options, separate each option with an `&`, for example: https://turbowarp.org/443603478?60fps&username=ExampleUsername
 
-To use these in the editor, fullscreen, or embed pages, just put the options after the `editor` or `fullscreen`, for example: https://turbowarp.org/15832807/fullscreen?fps=60
+To use these in the editor, fullscreen, or embed pages, just put the options after the `editor`, `fullscreen`, or `embed`, for example: https://turbowarp.org/15832807/fullscreen?fps=60
 
 ## `turbo`
 
