@@ -33,9 +33,8 @@ Warp timer makes scripts check to see if they are stuck in a long or infinite lo
 
 This has a performance impact (up to 3x slower in some cases), which is why it's not enabled by default.
 
-This can be controlled on a per-script basis using a [Script Flag](https://github.com/TurboWarp/scratch-gui/wiki/Script-Flags#tw-stuck)
+This can be controlled with a [URL parameter](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters#stuck) or on a per-script basis using a [Script Flag](https://github.com/TurboWarp/scratch-gui/wiki/Script-Flags#tw-stuck).
 
 ## Disable Compiler
 
 This turns off the TurboWarp compiler. This is only useful when debugging bugs in the compiler or when using the editor to create a project.
-
