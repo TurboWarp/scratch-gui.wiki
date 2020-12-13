@@ -38,7 +38,7 @@ https://turbowarp.org/313431210/fullscreen?hqpen
 
 ## `stuck`
 
-The `stuck` option can be used to enable Warp Timer/Stuck Checking by default.
+The `stuck` option can be used to enable Warp Timer by default.
 
 https://turbowarp.org/446742201?stuck
 
