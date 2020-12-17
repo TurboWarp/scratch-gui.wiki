@@ -6,6 +6,8 @@ Embedding TurboWarp is very similar to how you embed Scratch 3:
 
 Replace `414716080` with the ID of your project. Change width and height to match your needs. The player will automatically resize to fit.
 
+Feel free to use this however you please. If you expect to be driving more than a couple thousand daily views then consider letting me know ahead of time.
+
 ## URL parameters
 
 All [standard URL Parameters](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters) are still available, along with some special values exclusive to embeds:
