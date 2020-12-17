@@ -4,9 +4,7 @@ Embedding TurboWarp is very similar to how you embed Scratch 3:
 <iframe src="https://turbowarp.org/414716080/embed" width="499" height="416" allowtransparency="true" frameborder="0" scrolling="no" allowfullscreen></iframe>
 ```
 
-Replace `414716080` with the ID of your project. Change width and height to match your needs. The player will automatically resize to fit.
-
-Feel free to use this however you please. If you expect to be driving more than a couple thousand daily views then consider letting me know ahead of time.
+Replace `414716080` with the ID of your project. Change width and height to match your needs. The player will automatically resize to fit. Feel free to use this however you please.
 
 ## URL parameters
 
