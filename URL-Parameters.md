@@ -10,6 +10,8 @@ To combine options, separate each option with an `&`, for example: https://turbo
 
 To use these in the editor, fullscreen, or embed pages, just put the options after the `editor`, `fullscreen`, or `embed`, for example: https://turbowarp.org/15832807/fullscreen?fps=60
 
+-----
+
 ## `turbo`
 
 The `turbo` option can be used to enable Turbo Mode by default.
