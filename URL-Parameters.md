@@ -38,6 +38,8 @@ https://turbowarp.org/12785898?cloud_host=wss://clouddata.turbowarp.org
 
 Inclusion of `ws://` or `wss://` is optional but recommended. `wss://clouddata.turbowarp.org` is the default cloud data server used by TurboWarp, so this example doesn't actually change anything. Keep in mind that because TurboWarp uses HTTPS, insecure ws:// servers may not work. (localhost is generally exempt from this rule) Set this to an empty value to disable cloud variables entirely.
 
+It is not possible to use this to connect to Scratch's cloud variable server as their server requires password authentication, which TurboWarp will never ask for.
+
 ## `hqpen`
 
 The `hqpen` option can be used to enable [High Quality Pen](https://github.com/TurboWarp/scratch-gui/wiki/Advanced-Settings#high-quality-pen) by default.
