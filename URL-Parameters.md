@@ -1,6 +1,8 @@
-It's possible to control some TurboWarp settings from the URL. You do this by putting a `?` followed by various options described below.
-
 **Update: TurboWarp will automatically store settings in the page URL when activated, so you shouldn't have to do this manually anymore. Just apply your settings and copy the website URL.**
+
+-----
+
+It's possible to control some TurboWarp settings from the URL. You do this by putting a `?` followed by various options described below.
 
 To combine options, separate each option with an `&`, for example: https://turbowarp.org/443603478?60fps&username=ExampleUsername
 
