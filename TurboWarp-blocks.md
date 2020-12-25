@@ -2,6 +2,8 @@ TurboWarp has a section of blocks that allows you to use certain feature that ca
 
 These blocks **will not** work in Scratch and projects containing them **should not** be uploaded to the Scratch website (per [Scratch Terms of Use Section 4.4](https://scratch.mit.edu/terms_of_use)).
 
+"is compiled?" is the only exception; you can use it inside projects on Scratch just fine. If you don't use any TurboWarp-exclusive blocks, then there should be no issue with making your project in TurboWarp and uploading it to Scratch.
+
 ## last key pressed
 
 ![last key pressed](https://user-images.githubusercontent.com/33787854/103114770-9e63b180-4625-11eb-990f-8b07c664e857.png)
