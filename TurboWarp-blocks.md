@@ -1,8 +1,8 @@
 TurboWarp has a section of blocks that allows you to use certain feature that cannot normally be used.
 
-These blocks **will not** work in Scratch and projects containing them **should not** be uploaded to the Scratch website (per [Scratch Terms of Use Section 4.4](https://scratch.mit.edu/terms_of_use)).
+These blocks **will not** work in Scratch and projects containing them **should not** be uploaded to the Scratch website (per [Scratch Terms of Use Section 4.4](https://scratch.mit.edu/terms_of_use)). The only exception to this rule is "is compiled?", which will work perfectly fine in Scratch.
 
-"is compiled?" is the only exception; you can use it inside projects on Scratch just fine. If you don't use any TurboWarp-exclusive blocks, then there should be no issue with making your project in TurboWarp and uploading it to Scratch.
+If you don't use any TurboWarp-exclusive blocks, then there should be no issue with making your project in TurboWarp and uploading it to Scratch.
 
 ## last key pressed
 
