@@ -2,7 +2,7 @@ If TurboWarp is unable to load, here are some steps you should take to try to fi
 
 ## It might take a while
 
-TurboWarp has to download a LOT of JavaScript code, so it may take a while depending on your internet connection.
+TurboWarp has to download a lot of JavaScript code, so it may take a while depending on your internet connection.
 
 ## Update your browser
 
