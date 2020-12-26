@@ -16,4 +16,4 @@ This block is pretty simple, it tells you the last block that was pressed. It's 
 
 ![left mouse button down?](https://user-images.githubusercontent.com/33787854/103114804-c05d3400-4625-11eb-8716-a0f4fd1ed907.png)
 
-It's like "mouse down?" but lets you check each individual button. Keep in mind that due to how Scratch interprets mouse input, it's possible for a block like "is left mouse button down?" to report true while "mouse down" reports false.
+It's like "mouse down?" but lets you check each individual button. Keep in mind that due to how Scratch interprets mouse input, it's possible for a block like "is left mouse button down?" to report true while the standard "mouse down?" reports false.
