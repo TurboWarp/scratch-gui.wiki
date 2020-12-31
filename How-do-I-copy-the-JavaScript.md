@@ -1,6 +1,6 @@
 ## Short Answer
 
-It's complicated -- you probably don't want to.
+It's complicated.
 
 Work on allowing users to **package/HTMLify** TurboWarp is **ongoing**: https://garbomuffin.github.io/p3/
 
