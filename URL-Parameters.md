@@ -63,6 +63,8 @@ https://turbowarp.org/?clones=Infinity
 
 If specified, TurboWarp will download project data from this URL. Do not use together with a regular project ID.
 
-https://turbowarp.org/?project_url=https://projects.scratch.mit.edu/10128407
+https://turbowarp.org/?project_url=projects.scratch.mit.edu/10128407
+
+This works with any URL, not just projects.scratch.mit.edu. https:// is optional, but it is recommended to not put it because certain browser extensions can interpret that in weird ways.
 
 Note: The URL needs to be a direct download and support CORS (Access-Control-Allow-Origin: *). Many hosts don't support CORS, in which case you can use something like [cors-everywhere](https://github.com/Rob--W/cors-anywhere) to proxy the download.
