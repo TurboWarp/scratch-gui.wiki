@@ -18,4 +18,4 @@ Note that audio may not work until the user interacts with the project (for exam
 
 ## Quick note on licensing
 
-While some pages in TurboWarp are licensed under the GPLv3.0, the embed page is *not* one of these pages. It is licensed under the permissive [BSD-3-Clause License](https://github.com/TurboWarp/scratch-gui/blob/develop/LICENSE) and is not subject to the terms of the GPL. (In other words, it does not load any GPL-licensed code)
+While some pages in TurboWarp are licensed under the GPLv3.0, the embed page is *not* one of these pages. It is licensed under the permissive [BSD-3-Clause License](https://github.com/TurboWarp/scratch-gui/blob/develop/LICENSE) and is not subject to the terms of the GPL. (In other words, it does not load any GPL-licensed code and you are therefore not subject to the terms of the GPL)
