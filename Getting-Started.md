@@ -27,7 +27,7 @@ The process of getting each individual repo is essentially the same as Scratch, 
 
 The GUI is the minimum to TurboWarp built.
 
-```
+```bash
 # if you intend to modify the code and submit a PR, make a fork in GitHub and clone that repository instead
 git clone https://github.com/TurboWarp/scratch-gui
 cd scratch-gui
