@@ -20,7 +20,7 @@ Note that audio may not work until the user interacts with the project (for exam
 
 You may want to consider disabling cloud variables by setting the `username` parameter to an empty string, for example: https://turbowarp.org/443603478/embed?username
 
-This will ensure that your embed will not put undue load on our server and potentially reduce the amount of logging that your users are subject to (see https://turbowarp.org/privacy.html).
+This will ensure that your embed will not put undue load on our server and reduce the possible logging that your users are subject to (see https://turbowarp.org/privacy.html).
 
 ## Licensing
 
