@@ -16,9 +16,9 @@ Embeds also support the `autoplay` parameter, which will automatically hit the g
 
 Note that audio may not work until the user interacts with the project (for example, clicking). This is a restriction imposed by browsers. There is nothing TurboWarp can do to work around this.
 
-### `username`
+## Disabling cloud variables
 
-While this parameter is not special to the embed, you may want to consider explicitly setting the `username` parameter to an empty string, for example: https://turbowarp.org/443603478/embed?username
+You may want to consider disabling cloud variables by setting the `username` parameter to an empty string, for example: https://turbowarp.org/443603478/embed?username
 
 This will ensure that your embed will not put undue load on our server and potentially reduce the amount of logging that your users are subject to (see https://turbowarp.org/privacy.html).
 
