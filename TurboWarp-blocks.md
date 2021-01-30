@@ -8,7 +8,7 @@ If you don't use any TurboWarp-exclusive blocks, then there should be no issue w
 
 ![last key pressed](https://user-images.githubusercontent.com/33787854/103114770-9e63b180-4625-11eb-990f-8b07c664e857.png)
 
-This block is pretty simple, it tells you the last block that was pressed. It's intended to be used something like this:
+It tells you the last key that was pressed. It's intended to be used something like this:
 
 ![when any key pressed, do something with last key pressed](https://user-images.githubusercontent.com/33787854/103114791-b1768180-4625-11eb-9e63-dad0f21c3a36.png)
 
