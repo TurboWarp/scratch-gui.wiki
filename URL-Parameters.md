@@ -73,6 +73,12 @@ Allows you to change the size of the Scratch stage.
 
 https://turbowarp.org/editor?size=640x360
 
+## `scale`
+
+Controls the maximum relative scale of the player when in fullscreen mode.
+
+https://turbowarp.org/fullscreen?scale=2
+
 ## `project_url`
 
 If specified, TurboWarp will download project data from this URL. Do not use together with a regular project ID.
