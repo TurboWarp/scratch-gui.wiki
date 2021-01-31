@@ -67,7 +67,7 @@ Load a Scratch extension from a remote URL.
 
 https://turbowarp.org/editor?extension=https://extensions.turbowarp.org/fetch.js
 
-## `d` (stage dimensions) -- HAS NOT LANDED YET
+## `stage` (stage size) -- HAS NOT LANDED YET
 
 **Experimental**
 
