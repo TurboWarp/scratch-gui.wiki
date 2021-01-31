@@ -59,6 +59,22 @@ The `clones` option can be used to control the clone limit. Set this to `Infinit
 https://turbowarp.org/?clones=1000
 https://turbowarp.org/?clones=Infinity
 
+## `extension`
+
+**Experimental, subject to change. Do not rely upon.**
+
+Load a Scratch extension from a remote URL.
+
+https://turbowarp.org/editor?extension=https://extensions.turbowarp.org/fetch.js
+
+## `d` (stage dimensions) -- HAS NOT LANDED YET
+
+**Experimental**
+
+Allows you to change the size of the Scratch stage.
+
+https://turbowarp.org/editor?d=640x360
+
 ## `project_url`
 
 If specified, TurboWarp will download project data from this URL. Do not use together with a regular project ID.
