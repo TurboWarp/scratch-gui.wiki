@@ -25,3 +25,5 @@ If you don't need cloud variables, consider setting the `username` parameter to 
 ## Licensing
 
 While some pages in TurboWarp are licensed under the GPLv3.0, the embed page is *not* one of these pages. It is licensed under the permissive [BSD-3-Clause License](https://github.com/TurboWarp/scratch-gui/blob/develop/LICENSE_BSD) and is not subject to the terms of the GPL. (In other words, it does not load any GPL-licensed code and you are therefore not subject to the terms of the GPL)
+
+This also means that the embed will not load any addons, which are GPLv3.0.
