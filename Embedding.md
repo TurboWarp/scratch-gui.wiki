@@ -20,7 +20,7 @@ Note that audio may not work until the user interacts with the project (for exam
 
 By default the embed will generate a random username for each user. Unlike the homepage where this is remembered between visits, the embed generates a new one every visit. You can use the `username` URL parameter to override this behavior, for example: https://turbowarp.org/443603478/embed?username=1234
 
-If you don't need cloud variables, consider setting the `username` parameter to an empty value to reduce load on our server, for example: https://turbowarp.org/443603478/embed?username
+If you don't need cloud variables, consider setting the `username` parameter to an empty value to potentially reduce load on our server, for example: https://turbowarp.org/443603478/embed?username
 
 ## Licensing
 
