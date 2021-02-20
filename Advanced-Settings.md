@@ -19,6 +19,12 @@ Note that this may affect performance and it may make some projects (especially 
 
 This can be controlled with a [URL parameter](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters#hqpen).
 
+## Interpolation
+
+Interpolation is an experimental feature that tries to make project motion smoother without making projects run faster than expected.
+
+Note: This feature will reduce performance by as much as half.
+
 ## Infinite Clones
 
 It turns off the clone limit.
