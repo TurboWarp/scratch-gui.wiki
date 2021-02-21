@@ -21,9 +21,11 @@ This can be controlled with a [URL parameter](https://github.com/TurboWarp/scrat
 
 ## Interpolation
 
-Interpolation is an experimental feature that tries to make project motion smoother without making projects run faster than expected.
+Interpolation is an experimental feature that tries to make project motion smoother without making projects run faster than expected. (If you've ever tried to play a game at 60 FPS and realized it was running at double speed, that's the problem interpolation tries to solve)
 
-Note: This feature will reduce performance by as much as half.
+Pen cannot be interpolated and you may see some occasionally graphical glitches.
+
+Note: This feature may drastically reduce performance.
 
 ## Infinite Clones
 
