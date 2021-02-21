@@ -23,7 +23,7 @@ This can be controlled with a [URL parameter](https://github.com/TurboWarp/scrat
 
 Interpolation is an experimental feature that tries to make project motion smoother without making projects run faster than expected. (If you've ever tried to play a game at 60 FPS and realized it was running at double speed, that's the problem interpolation tries to solve)
 
-Pen cannot be interpolated and you may see some occasionally graphical glitches.
+Pen cannot be interpolated and you may see some occasional graphical glitches.
 
 Note: This feature may drastically reduce performance.
 
