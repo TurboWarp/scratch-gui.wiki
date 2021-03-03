@@ -2,7 +2,7 @@
 
 It's complicated and you probably don't want to.
 
-Work on allowing users to **package/HTMLify** TurboWarp is **ongoing**: https://garbomuffin.github.io/p3/
+Work on allowing users to **package/HTMLify** TurboWarp is **ongoing**: https://packager.turbowarp.org/
 
 For a project that intends to output readable JavaScript, check out [Leopard](https://leopardjs.now.sh/).
 
