@@ -22,6 +22,10 @@ By default the embed will generate a random username for each user. Unlike the h
 
 If you don't need cloud variables, consider setting the `username` parameter to an empty value to potentially reduce load on our server, for example: https://turbowarp.org/443603478/embed?username
 
+## Security considerations
+
+If you use user-supplied information to generate an embed link, please make sure to use encodeURIComponent or other sanitation to make sure that users cannot specify arbitrary parameters.
+
 ## Licensing
 
 While some pages in TurboWarp are licensed under the GPLv3.0, the embed page is *not* one of these pages. It is licensed under the permissive [BSD-3-Clause License](https://github.com/TurboWarp/scratch-gui/blob/develop/LICENSE_BSD) and is not subject to the terms of the GPL. (In other words, it does not load any GPL-licensed code and you are therefore not subject to the terms of the GPL)
