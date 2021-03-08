@@ -24,7 +24,7 @@ If you don't need cloud variables, consider setting the `username` parameter to 
 
 ## Security considerations
 
-If you use user-supplied information to generate an embed link, please make sure to use encodeURIComponent or other  sanitization to make sure that users cannot specify arbitrary parameters.
+If you use user-supplied information to generate an embed link, please make sure to use encodeURIComponent or other sanitization to make sure that users cannot specify arbitrary parameters, as some parameters can cause **remote code execution**.
 
 ## Licensing
 
