@@ -4,6 +4,10 @@ These blocks **will not** work in Scratch and projects containing them **should 
 
 If you don't use any TurboWarp-exclusive blocks, then there should be no issue with making your project in TurboWarp and uploading it to Scratch. (it will just look like a project made with the offline editor)
 
+## Notice
+
+The fate of these blocks in the near future is uncertain. If you don't *absolutely need* to use them, I would recommend avoiding them for now.
+
 ## last key pressed
 
 ![last key pressed](https://user-images.githubusercontent.com/33787854/103114770-9e63b180-4625-11eb-990f-8b07c664e857.png)
