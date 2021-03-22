@@ -75,6 +75,7 @@ https://turbowarp.org/editor?extension=https://extensions.turbowarp.org/fetch.js
 Allows you to change the size of the Scratch stage.
 
 https://turbowarp.org/editor?size=640x360
+-->
 
 ## `scale`
 
