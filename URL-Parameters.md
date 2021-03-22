@@ -1,3 +1,5 @@
+## Only hidden URL parameters are listed here
+
 TurboWarp will automatically store settings such as turbo mode, 60 FPS, high quality pen, etc. in the URL.
 
 Some advanced options still need to be manually applied. This page only documents these advanced options.
@@ -67,6 +69,7 @@ Load a Scratch extension from a remote URL.
 
 https://turbowarp.org/editor?extension=https://extensions.turbowarp.org/fetch.js
 
+<!--
 ## `size`
 
 Allows you to change the size of the Scratch stage.
