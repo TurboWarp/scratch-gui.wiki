@@ -17,8 +17,6 @@ Project pictured: https://scratch.mit.edu/projects/437594584/ with seed 803258.
 
 Note that this may affect performance and it may make some projects (especially those use tiled stamps or precise pen) look worse.
 
-This can be controlled with a [URL parameter](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters#hqpen).
-
 ## Interpolation
 
 Interpolation is an experimental feature that tries to make project motion smoother without making projects run faster than expected. (If you've ever tried to play a game at 60 FPS and realized it was running at double speed, that's the problem interpolation tries to solve)
@@ -31,8 +29,6 @@ Note: This feature may drastically reduce performance.
 
 It turns off the clone limit.
 
-This can be controlled with a [URL parameter](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters#clones).
-
 ## Warp Timer
 
 (Previously called "Stuck Checking")
@@ -40,8 +36,6 @@ This can be controlled with a [URL parameter](https://github.com/TurboWarp/scrat
 Warp timer makes scripts check to see if they are stuck in a long or infinite loop, and run at a low framerate (~2 fps) instead of getting completely stuck until the loop completes (if the loop ever finishes). The easiest way to demonstrate this is with a project like https://turbowarp.org/446742201?stuck. Compare what happens with the warp timer enabled and disabled.
 
 This has a performance impact (up to 3x slower in some cases), which is why it's not enabled by default.
-
-This can be controlled with a [URL parameter](https://github.com/TurboWarp/scratch-gui/wiki/URL-Parameters#stuck) or on a per-script basis using a [Script Flag](https://github.com/TurboWarp/scratch-gui/wiki/Script-Flags#tw-stuck).
 
 ## Disable Compiler
 
