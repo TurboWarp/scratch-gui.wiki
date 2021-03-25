@@ -26,10 +26,6 @@ If you don't need cloud variables, consider setting the `username` parameter to 
 
 If you use user-supplied information to generate an embed link, please make sure to use encodeURIComponent or other sanitization to make sure that users cannot specify arbitrary parameters, as some parameters can cause **remote code execution**.
 
-## Licensing
+## License
 
-While some pages in TurboWarp are licensed under the GPLv3.0, the embed page is *not* one of these pages. It is licensed under the permissive [BSD-3-Clause License](https://github.com/TurboWarp/scratch-gui/blob/develop/LICENSE_BSD) and is not subject to the terms of the GPL. (In other words, it does not load any GPL-licensed code and you are therefore not subject to the terms of the GPL)
-
-This also means that the embed will not load any addons, which are GPLv3.0.
-
-*I am not a lawyer and this is not legal advice.*
+TurboWarp is licensed under the GPLv3.0. Whether or not embedding a GPLv3.0 website with an <iframe> forces the entire website to be GPLv3.0 is unclear and untested in court. However, the general consensus appears amongst people who aren't lawyers is that it does not. If you have concerns, ask a lawyer.
