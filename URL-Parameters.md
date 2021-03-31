@@ -83,6 +83,12 @@ Controls the maximum relative scale of the player when in fullscreen mode.
 
 https://turbowarp.org/fullscreen?scale=2
 
+## `nocompile`
+
+It turns off the compiler. You probably shouldn't enable this.
+
+https://turbowarp.org/?nocompile
+
 ## `project_url`
 
 If specified, TurboWarp will download project data from this URL. Do not use together with a regular project ID.
