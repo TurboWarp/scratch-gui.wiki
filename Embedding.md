@@ -28,4 +28,4 @@ If you use user-supplied information to generate embed links, please make sure t
 
 ## License
 
-TurboWarp is licensed under the [GPLv3.0](https://github.com/TurboWarp/scratch-gui/blob/develop/LICENSE). Talk to a lawyer if you're not sure what this means.
+TurboWarp is licensed under the [GPLv3.0](https://github.com/TurboWarp/scratch-gui/blob/develop/LICENSE). Talk to a lawyer if you're not sure what this means when used as an <iframe>.
