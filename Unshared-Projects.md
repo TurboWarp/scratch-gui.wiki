@@ -12,7 +12,7 @@ If you want your projects to remain private, don't share the project ID (the num
 
 If the project ID has already been leaked, save a copy of the project (File > Save as a copy) and delete everything from the original project.  **Deleting a project through the My Stuff page (even emptying the trash) is not enough.** You must manually clear everything from the project. Keep in mind that if the project ID is already public, it's possible that someone has already downloaded it to their computer.
 
-If you're reading this, you may as download a backup of the project to your computer for safekeeping so that you don't have to learn the importance of backups the hard way.
+This would be a good opportunity to download a backup of the project to your computer for safekeeping so that you don't have to learn the importance of backups the [hard way](https://ocular.jeffalo.net/search?q=project%20disappeared&sort=relevance).
 
 ## Couldn't you fix it?
 
