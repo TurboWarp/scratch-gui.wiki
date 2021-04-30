@@ -4,7 +4,7 @@ To be clear: **This is a problem with the Scratch API that's been around for yea
 
 Even the official development version of Scratch can view unshared projects: https://llk.github.io/scratch-gui/develop/#1 As TurboWarp uses the exact same project loading code as Scratch, it's also able to load unshared projects the same way.
 
-Would it be possible to disable unshared project loading in TurboWarp? Sure, but it wouldn't fix the root cause and people would still view them just as easily as before by using [another tool](https://www.google.com/search?hl=en&q=unshared%20project%20viewer%20scratch) or accessing the API directly.
+Would it be possible to disable unshared project loading in TurboWarp? Sure, but it wouldn't fix the root cause and people would still view them just as easily as before by using the Scratch GUI development build or [any other tool](https://www.google.com/search?hl=en&q=unshared%20project%20viewer%20scratch).
 
 ## I don't want people to see my unshared projects
 
