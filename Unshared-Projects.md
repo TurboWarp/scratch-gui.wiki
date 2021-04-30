@@ -21,3 +21,7 @@ It would be possible to make TurboWarp not load unshared projects, but it wouldn
 ## Why is project ID 1 like that?
 
 Curious people have typed in https://turbowarp.org/1 and found a strange project. That's just what the Scratch API returns when you ask for the project with ID 1. We don't know why it's like this either. All we know is that it was last editing in spring 2019 with Scratch 3. The *real* first project on Scratch has likely been lost to time.
+
+## The project is shared, why am I seeing this link?
+
+The project may have been shared very recently or there was a temporary outage. Let me know on [Scratch](https://scratch.mit.edu/users/GarboMuffin/#comments) if it doesn't resolve itself automatically.
