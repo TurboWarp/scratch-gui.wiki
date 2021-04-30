@@ -14,10 +14,10 @@ You may as well use this as an opportunity to download a backup of the project t
 
 Project IDs are sufficiently large and increasing at a fast enough rate that manually scanning all project IDs to find a certain project is difficult and not worth anyone's time.
 
-## Why is project ID 1 like that?
-
-Curious people may have typed in https://turbowarp.org/1 and found a strange project. That's just what the Scratch API returns when you ask for the project with ID 1. We don't know why it's like this either. All we know is that it's a Scratch 3.0 project that was last edited around spring 2019. The *real* first project on Scratch has been lost to time.
-
 ## Couldn't you fix it?
 
 It would be possible to make TurboWarp not load unshared projects, but it wouldn't fix the root cause and people would still view them just as easily as before by using the official Scratch GUI development build or [any other tool](https://www.google.com/search?hl=en&q=unshared%20project%20viewer%20scratch).
+
+## Why is project ID 1 like that?
+
+Curious people may have typed in https://turbowarp.org/1 and found a strange project. That's just what the Scratch API returns when you ask for the project with ID 1. We don't know why it's like this either. All we know is that it's a Scratch 3.0 project that was last edited around spring 2019. The *real* first project on Scratch has been lost to time.
