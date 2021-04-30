@@ -1,10 +1,10 @@
 You've probably noticed that TurboWarp can load unshared projects, and you might be concerned about that.
 
-To be clear: **This is a problem with the Scratch API that's been around for years.** It's not a bug in TurboWarp.
+To be clear: **This is a problem with the Scratch API that's been around for years. It's not a bug in TurboWarp.**
 
-Even the official development version of Scratch can view unshared projects: https://llk.github.io/scratch-gui/develop/#1 As TurboWarp uses the exact same project loading code as Scratch, it's also able to load unshared projects the same way.
+Even the official development version of Scratch GUI can view unshared projects: https://llk.github.io/scratch-gui/develop/#1
 
-Would it be possible to disable unshared project loading in TurboWarp? Sure, but it wouldn't fix the root cause and people would still view them just as easily as before by using the Scratch GUI development build or [any other tool](https://www.google.com/search?hl=en&q=unshared%20project%20viewer%20scratch).
+As TurboWarp uses the exact same project loading code as Scratch, it's also able to load unshared projects the same way.
 
 ## I don't want people to see my unshared projects
 
@@ -17,3 +17,7 @@ Project IDs are sufficiently large and increasing at a fast enough rate that man
 ## Why is project ID 1 like that?
 
 Curious people may have typed in https://turbowarp.org/1 and found a strange project. That's just what the Scratch API returns when you ask for the project with ID 1. We don't know why it's like this either. All we know is that it's a Scratch 3.0 project that was last edited around spring 2019. The *real* first project on Scratch has been lost to time.
+
+## Couldn't you fix it?
+
+It would be possible to make TurboWarp not load unshared projects, but it wouldn't fix the root cause and people would still view them just as easily as before by using the official Scratch GUI development build or [any other tool](https://www.google.com/search?hl=en&q=unshared%20project%20viewer%20scratch).
