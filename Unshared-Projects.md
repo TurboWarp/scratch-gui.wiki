@@ -6,4 +6,4 @@ Even the official development version of Scratch can view unshared projects: htt
 
 ## I don't want people to see my unshared projects
 
-Don't share the project ID (the numbers in the project URL) with anyone. If you already have, **save a copy of the project** and delete everything from the original project. **Deleting a project through the My Stuff page (even deleting it "permanently") is not enough. You must manually clear everything from the project.** Keep in mind that if the project's already public, it's possible that someone has already downloaded it to their computer.
+Don't share the project ID (the numbers in the project URL) with anyone. If you already have, **save a copy of the project** and delete everything from the original project. **Deleting a project through the My Stuff page (even emptying the trash) is not enough. You must manually clear everything from the project.** Keep in mind that if the project's already public, it's possible that someone has already downloaded it to their computer.
