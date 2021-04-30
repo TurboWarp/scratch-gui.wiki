@@ -22,6 +22,6 @@ It would be possible to make TurboWarp not load unshared projects, but it wouldn
 
 Curious people have visited https://turbowarp.org/1 and found a strange project. That's just what the Scratch API returns when you ask for the project with ID 1. Some story applies to all the other low project IDs. We don't know why those projects are the way that they are.
 
-## The project is shared, why am I seeing this link?
+## The project is shared. Why am I seeing this link?
 
-This is normal if the project was shared very recently. Let me know on [Scratch](https://scratch.mit.edu/users/GarboMuffin/#comments) if it doesn't resolve itself automatically.
+This is normal if the project was shared very recently. Let me know on [Scratch](https://scratch.mit.edu/users/GarboMuffin/#comments) and I can fix it if it doesn't resolve itself within a few hours.
