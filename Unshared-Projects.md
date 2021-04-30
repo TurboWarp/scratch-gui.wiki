@@ -8,11 +8,11 @@ As TurboWarp uses the exact same project loading code as Scratch, it's also able
 
 ## I don't want people to see my unshared projects
 
-Don't share the project ID (the numbers in the project URL) with anyone. If the project ID has already become public, save a copy of the project (File > Save as a copy) and delete everything from the original project.  **Deleting a project through the My Stuff page (even emptying the trash) is not enough. You must manually clear everything from the project.** Keep in mind that if the project ID is already public, it's possible that someone has already downloaded it to their computer.
+If you want your projects to remain private, don't share the project ID (the numbers in the project URL) with anyone you don't trust. This may include both links and screenshots.
 
-You may as well use this as an opportunity to download a backup of the project to your computer for safekeeping so that you don't have to learn the importance of backups the hard way.
+If the project ID has already been leaked, save a copy of the project (File > Save as a copy) and delete everything from the original project.  **Deleting a project through the My Stuff page (even emptying the trash) is not enough.** You must manually clear everything from the project. Keep in mind that if the project ID is already public, it's possible that someone has already downloaded it to their computer.
 
-Project IDs are sufficiently large and increasing at a fast enough rate that manually scanning all project IDs to find a certain project is difficult and not worth anyone's time.
+If you're reading this, you may as download a backup of the project to your computer for safekeeping so that you don't have to learn the importance of backups the hard way.
 
 ## Couldn't you fix it?
 
@@ -20,4 +20,4 @@ It would be possible to make TurboWarp not load unshared projects, but it wouldn
 
 ## Why is project ID 1 like that?
 
-Curious people may have typed in https://turbowarp.org/1 and found a strange project. That's just what the Scratch API returns when you ask for the project with ID 1. We don't know why it's like this either. All we know is that it's a Scratch 3.0 project that was last edited around spring 2019. The *real* first project on Scratch has been lost to time.
+Curious people have typed in https://turbowarp.org/1 and found a strange project. That's just what the Scratch API returns when you ask for the project with ID 1. We don't know why it's like this either. All we know is that it was last editing in spring 2019 with Scratch 3. The *real* first project on Scratch has likely been lost to time.
