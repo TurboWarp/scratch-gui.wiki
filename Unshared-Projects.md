@@ -6,7 +6,9 @@ Even the official development version of Scratch can view unshared projects: htt
 
 ## I don't want people to see my unshared projects
 
-Don't share the project ID (the numbers in the project URL) with anyone. If the project ID has already become public, **save a copy of the project** and delete everything from the original project. **Deleting a project through the My Stuff page (even emptying the trash) is not enough. You must manually clear everything from the project.** Keep in mind that if the project ID is already public, it's possible that someone has already downloaded it to their computer.
+Don't share the project ID (the numbers in the project URL) with anyone. If the project ID has already become public, save a copy of the project (File > Save as a copy) and delete everything from the original project.  **Deleting a project through the My Stuff page (even emptying the trash) is not enough. You must manually clear everything from the project.** Keep in mind that if the project ID is already public, it's possible that someone has already downloaded it to their computer. You may as well use this as an opportunity to also download the project to your computer for safekeeping so that you don't have to learn the importance of backups the hard way.
+
+Project IDs are sufficiently large and increasing at a fast enough rate that manually scanning all project IDs to find a certain project is difficult and not worth anyone's time.
 
 ## Why is project ID 1 like that?
 
