@@ -4,6 +4,8 @@ To be clear: **This is a problem with the Scratch API that's been around for yea
 
 Even the official development version of Scratch can view unshared projects: https://llk.github.io/scratch-gui/develop/#1 As TurboWarp uses the exact same project loading code as Scratch, it's also able to load unshared projects the same way.
 
+Would it be possible to disable unshared project loading in TurboWarp? Sure, but it wouldn't fix the root cause and people would still view them just as easily as before by using [another tool](https://www.google.com/search?hl=en&q=unshared%20project%20viewer%20scratch) or accessing the API directly.
+
 ## I don't want people to see my unshared projects
 
 Don't share the project ID (the numbers in the project URL) with anyone. If the project ID has already become public, save a copy of the project (File > Save as a copy) and delete everything from the original project.  **Deleting a project through the My Stuff page (even emptying the trash) is not enough. You must manually clear everything from the project.** Keep in mind that if the project ID is already public, it's possible that someone has already downloaded it to their computer.
