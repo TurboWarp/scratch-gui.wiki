@@ -8,11 +8,13 @@ As TurboWarp uses the exact same project loading code as Scratch, it's also able
 
 ## I don't want people to see my unshared projects
 
-If you want your projects to remain private, don't share the project ID (the numbers in the project URL) with anyone you don't trust. That means you need to be careful not to sure links to your project or screenshots/videos of your project that include your browser's URL bar.
+If you want your projects to remain private, don't share the project ID (the numbers in the project URL) with anyone you don't trust. That means you shouldn't share links to your project or screenshots/videos of your project that include your browser's URL bar.
 
-If the project ID has already been leaked, save a copy of the project (File > Save as a copy) and delete everything from the original project.  **Deleting a project through the My Stuff page (even emptying the trash) is not enough.** You must manually clear everything from the project. Keep in mind that if the project ID is already public, it's possible that someone has already downloaded it to their computer.
+If the project ID has already been leaked and you don't want people to see the project, save a copy of the project (File > Save as a copy) and delete everything from the original project.  **Deleting a project through the My Stuff page (even emptying the trash) is not enough.** You must manually clear everything from the project. Keep in mind that if the project ID is already public, it's possible that someone has already downloaded it to their computer.
 
 This would be a good opportunity to download a backup of the project to your computer for safekeeping so that you don't have to learn the importance of backups the [hard way](https://ocular.jeffalo.net/search?q=project%20disappeared&sort=relevance).
+
+Another alternative to keep your project secure would be to use the offline editor. We could recommended [TurboWarp Desktop](https://desktop.turbowarp.org/) :)
 
 ## Couldn't you fix it?
 
