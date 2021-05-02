@@ -14,7 +14,7 @@ If the project ID has already been leaked and you don't want people to see the p
 
 This would be a good opportunity to download a backup of the project to your computer for safekeeping so that you don't have to learn the importance of backups the [hard way](https://ocular.jeffalo.net/search?q=project%20disappeared&sort=relevance).
 
-Another alternative to keep your project secure would be to use the offline editor. We could recommended [TurboWarp Desktop](https://desktop.turbowarp.org/) :)
+Another alternative to keep your project secure would be to use the offline editor. We would recommended [TurboWarp Desktop](https://desktop.turbowarp.org/) :)
 
 ## Couldn't you fix it?
 
