@@ -6,7 +6,7 @@ Even the official development version of Scratch GUI can view unshared projects:
 
 As TurboWarp uses the exact same project loading code as Scratch, it's also able to load unshared projects the same way.
 
-## If you don't want people to see your unshared projects
+## If you don't want people to see your unshared projects...
 
 Don't share the project ID (the numbers in the project URL) with others. That includes links to your project and screenshots/videos of your project that include your browser's URL bar.
 
