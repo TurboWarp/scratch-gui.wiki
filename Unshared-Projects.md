@@ -6,9 +6,9 @@ Even the official development version of Scratch GUI can view unshared projects:
 
 As TurboWarp uses the exact same project loading code as Scratch, it's also able to load unshared projects the same way.
 
-## I don't want people to see my unshared projects
+## If you don't want people to see your unshared projects
 
-If you want your projects to remain private, don't share the project ID (the numbers in the project URL) with others. That includes links to your project and screenshots/videos of your project that include your browser's URL bar.
+Don't share the project ID (the numbers in the project URL) with others. That includes links to your project and screenshots/videos of your project that include your browser's URL bar.
 
 If the project ID has already been leaked, and you don't want people to see the project, save a copy of the project (File > Save as a copy) and delete everything from the original project. **Deleting a project through the My Stuff page (even emptying the trash) is not enough.** You must manually clear everything from the project. If someone already downloaded the project to their computer before you did this, there's not much you can directly do about that.
 
