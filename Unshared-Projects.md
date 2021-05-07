@@ -16,7 +16,7 @@ This would be a good opportunity to download a backup of the project to your com
 
 Another alternative to keep your project secure would be to use the offline editor. We would recommend [TurboWarp Desktop](https://desktop.turbowarp.org/) :)
 
-## Couldn't you fix it?
+## Couldn't TurboWarp fix it?
 
 It would be possible to make TurboWarp not load unshared projects, but it wouldn't fix the root cause and people would still view them just as easily as before by using the official Scratch GUI development build or [any other tool](https://www.google.com/search?hl=en&q=unshared%20project%20viewer%20scratch).
 
