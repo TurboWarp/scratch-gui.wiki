@@ -1,3 +1,3 @@
 As it says: The TurboWarp project does not accept donations.
 
-Consider donating to Scratch or Fosshost instead.
+Donate to [Fosshost](https://fosshost.org/donate) or [Scratch](https://scratch.mit.edu/donate) instead.
