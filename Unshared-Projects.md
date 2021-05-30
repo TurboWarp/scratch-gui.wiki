@@ -20,6 +20,8 @@ Another alternative to keep your project safe would be to use the offline editor
 
 It would be possible to make TurboWarp refuse to load unshared projects, but *the root cause is still the Scratch API* and people will still view them as easily as before by using the official Scratch GUI builds or [any other tool](https://www.google.com/search?hl=en&q=unshared%20project%20viewer%20scratch).
 
+This is a problem that can only be fixed by the Scratch Team.
+
 ## What is project ID 1?
 
 Curious people have visited https://turbowarp.org/1 or https://llk.github.io/scratch-gui/develop/#1 and found a strange project. That's just what the Scratch API returns when you ask for the project with ID 1. Some story applies to all the other low project IDs. We don't know why these projects are what they are.
