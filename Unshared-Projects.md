@@ -2,7 +2,7 @@ You've probably noticed that TurboWarp, forkphorus, etc. can load unshared proje
 
 ### This is a problem with the Scratch API that's been around as long as the Scratch website has existed. It's not a TurboWarp bug.
 
-Even the Scratch GUI development builds (maintained and controlled by the Scratch Team) can view unshared projects: https://llk.github.io/scratch-gui/develop/#1, which implies that the Scratch Team does not consider this a major issue. As TurboWarp uses the exact same project loading code as Scratch GUI, it's also able to load unshared projects.
+Even the Scratch GUI development builds (maintained and controlled by the Scratch Team) can view unshared projects (https://llk.github.io/scratch-gui/develop/#1) which implies that the Scratch Team does not consider this an issue. As TurboWarp uses the exact same project loading code as Scratch GUI, it's also able to load unshared projects.
 
 ## If you don't want people to see your unshared projects
 
