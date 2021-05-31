@@ -1,12 +1,10 @@
 You've probably noticed that TurboWarp, forkphorus, etc. can load unshared projects, and you might be concerned about that.
 
-### This is a design flaw of the Scratch API that's been around for years. It's not a TurboWarp bug.
+### This is a problem with the Scratch API that's been around as long as the Scratch website has existed. It's not a TurboWarp bug.
 
-Even the official development builds of Scratch GUI can view unshared projects: https://llk.github.io/scratch-gui/develop/#1
+Even the Scratch GUI development builds (maintained and controlled by the Scratch Team) can view unshared projects: https://llk.github.io/scratch-gui/develop/#1, which implies to us that the Scratch Team does not consider this a major issue. As TurboWarp uses the exact same project loading code as Scratch GUI, it's also able to load unshared projects.
 
-As TurboWarp uses the exact same project loading code as Scratch GUI, it's also able to load unshared projects.
-
-## If you don't want people to see your unshared projects...
+## If you don't want people to see your unshared projects
 
 Don't share the project ID (the numbers in the project URL) with others. That includes links to your project and screenshots/videos that include your browser's URL bar.
 
@@ -14,11 +12,11 @@ If the project ID has already been leaked, and you don't want people to see the 
 
 This would be a good opportunity to download a backup of the project to your computer for safekeeping so that you don't have to learn the importance of backups the [hard way](https://ocular.jeffalo.net/search?q=project%20disappeared&sort=relevance).
 
-Another alternative to keep your project safe would be to use the offline editor. We recommend [TurboWarp Desktop](https://desktop.turbowarp.org/) :)
+Another alternative to keep your project safe would be to use the offline editor. We recommend [TurboWarp Desktop](https://desktop.turbowarp.org/).
 
 ## Couldn't TurboWarp fix it?
 
-It would be possible to make TurboWarp refuse to load unshared projects, but *the root cause is still the Scratch API* and people will still view them as easily as before by using the official Scratch GUI builds or [any other tool](https://www.google.com/search?hl=en&q=unshared%20project%20viewer%20scratch).
+While it would be possible to make TurboWarp refuse to load unshared projects, the root cause is the Scratch API. People would still be able to view unshared projects just as easily as before using the official Scratch GUI builds or [any other tool](https://www.google.com/search?hl=en&q=unshared%20project%20viewer%20scratch). Nothing would change.
 
 This is a problem that can only be fixed by the Scratch Team.
 
