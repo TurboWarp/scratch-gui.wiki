@@ -11,15 +11,11 @@ Make sure you have these installed:
 
 You might have to restart your terminal or computer for them to be fully installed.
 
-Also note that Scratch, and by consequence TurboWarp, are *very large* and may take a lot of time, disk space, and bandwidth (gigabytes, plural).
+Also note that Scratch, and by consequence TurboWarp, are *very large* and may take a lot of time, disk space, and bandwidth.
 
 ### Repos
 
-TurboWarp is organized in the same way as Scratch. We fork a few of them to add our changes. Of note to TurboWarp:
-
- - TurboWarp/scratch-gui: the interface for the Scratch player and the TurboWarp website
- - TurboWarp/scratch-vm: the compiler
- - TurboWarp/scratch-render: Scratch's renderer with some relatively minimal changes
+TurboWarp is organized in the same way as Scratch. We fork a few of them to add our changes. All the "scratch-" repositories listed on https://github.com/TurboWarp are our Scratch forks.
 
 The process of getting each individual repo is essentially the same as Scratch, see: https://github.com/LLK/scratch-gui/wiki/Getting-Started
 
