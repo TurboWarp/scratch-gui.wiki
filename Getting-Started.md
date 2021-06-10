@@ -1,4 +1,4 @@
-These are the instructions for setting up the TurboWarp development environment on your own computer.
+These are the instructions for setting up the TurboWarp development environment or making custom builds on your own computer.
 
 If you just want to use TurboWarp, visit https://turbowarp.org/. You don't need to follow these instructions.
 
@@ -31,7 +31,7 @@ scratch-gui will load TurboWarp's forks of scratch-vm and scratch-render from Gi
 
 ### Getting the VM and renderer
 
-You do not need to do this if you are only interesting in scratch-gui.
+If you're interested in changing parts of TurboWarp other than the GUI, you have to do extra steps. You do not need to do this if you are only interesting in scratch-gui.
 
 ```bash
 # if you intend to modify the code and submit a PR, make a fork in GitHub and clone that repository instead
