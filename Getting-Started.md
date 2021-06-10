@@ -13,7 +13,7 @@ You might have to restart your terminal or computer for them to be fully install
 
 Also note that Scratch, and by consequence TurboWarp, are *very large* and may take a lot of time, disk space, and bandwidth.
 
-### Repos
+### Individual repos
 
 TurboWarp is organized in the same way as Scratch. We fork a few of them to add our changes. All the "scratch-" repositories listed on https://github.com/TurboWarp are our Scratch forks.
 
