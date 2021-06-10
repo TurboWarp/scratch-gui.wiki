@@ -13,9 +13,7 @@ You might have to restart your terminal or computer for them to be fully install
 
 ### A note on how Scratch is organized
 
-Scratch 3 is organized into a bunch of different repositories. Each implements a part of the app.
-
-Here's the ones that TurboWarp cares enough about to fork:
+Scratch 3 is organized into a bunch of different repositories. Each implements a part of the app. Here's the ones that TurboWarp cares enough about to fork:
 
  - scratch-vm executes the project and is where the compiler lives
  - scratch-render renders sprites and implements "touching" blocks and is where high quality pen lives
