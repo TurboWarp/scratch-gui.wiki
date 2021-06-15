@@ -22,7 +22,7 @@ Create a new discussion if you have questions following this guide: https://gith
 
 The request will be accepted within a few days.
 
-If the request is rejected, that most likely means that Scratch (and by extension, TurboWarp) does not support that language.
+If the request is rejected, that most likely means that Scratch (and by extension, TurboWarp) does not support that language or that we already have enough translators for that language.
 
 ### Writing translations
 
