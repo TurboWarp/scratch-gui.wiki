@@ -24,7 +24,7 @@ The request will be accepted within a few days.
 
 If the request is rejected, that most likely means that Scratch (and by extension, TurboWarp) does not support that language or that we already have enough translators for that language.
 
-### Writing translations
+## Writing translations
 
 Find your language on https://www.transifex.com/turbowarp/turbowarp/dashboard/ and click the Translate button.
 
