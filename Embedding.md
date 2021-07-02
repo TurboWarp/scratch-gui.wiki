@@ -29,3 +29,7 @@ If you use user-supplied information to generate embed links, please make sure t
 ## License
 
 TurboWarp is licensed under the [GPLv3.0](https://github.com/TurboWarp/scratch-gui/blob/develop/LICENSE). An <iframe> of a GPLv3.0 work *probably* doesn't create a derivative work under the GPLv3.0, but I am not a lawyer. Talk to a real lawyer if this is a concern.
+
+## Need more control?
+
+Try the [TurboWarp Packager](https://packager.turbowarp.org/).
