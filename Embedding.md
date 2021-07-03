@@ -4,7 +4,7 @@ Embedding TurboWarp is very similar to how you embed Scratch 3:
 <iframe src="https://turbowarp.org/414716080/embed" width="499" height="416" allowtransparency="true" frameborder="0" scrolling="no" allowfullscreen></iframe>
 ```
 
-Replace `414716080` with the ID of your project. Change width and height to match your needs and the player will automatically resize to fit. The dimensions above of 499x416 will result in the stage itself being rendered without distortion at the default stage size (480x360).
+Replace `414716080` with the ID of your project. The dimensions above of 499x416 will result in the stage itself being rendered without distortion at the default stage size (480x360), but you can change it to anything and the player will automatically resize to fit.
 
 ## URL parameters
 
