@@ -1,3 +1,5 @@
+# This page has moved to https://docs.turbowarp.org/advanced-settings
+
 ## High Quality Pen
 
 High Quality Pen makes the pen change resolution to match the size it's displayed at rather than being stuck at 480x360.
