@@ -1,3 +1,5 @@
+# This page has moved to https://docs.turbowarp.org/url-parameters
+
 ## Only hidden URL parameters are listed here
 
 TurboWarp will automatically store settings such as turbo mode, 60 FPS, high quality pen, etc. in the URL.
