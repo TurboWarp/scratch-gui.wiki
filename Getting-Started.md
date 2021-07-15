@@ -1,3 +1,7 @@
+# This page has moved to https://docs.turbowarp.org/development/getting-started
+
+---
+
 These are the instructions for setting up the TurboWarp development environment or making custom builds on your own computer.
 
 If you just want to use TurboWarp, visit https://turbowarp.org/. You don't need to follow these instructions.
