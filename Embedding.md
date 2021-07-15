@@ -1,7 +1,5 @@
 # This page has moved to https://docs.turbowarp.org/embedding
 
----
-
 Embedding TurboWarp is very similar to how you embed Scratch 3:
 
 ```html
