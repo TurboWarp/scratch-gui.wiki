@@ -1,3 +1,5 @@
+# This page has moved to https://docs.turbowarp.org/unshared-projects
+
 You've probably noticed that TurboWarp, forkphorus, etc. can load unshared projects, and you might be concerned about that.
 
 ### This is a problem with the Scratch API that's been around for at least seven years. It's not a TurboWarp bug.
