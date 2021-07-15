@@ -1,3 +1,5 @@
+# This page has moved to https://docs.turbowarp.org/javascript
+
 ## Short Answer
 
  * If you want to package/HTMLify TurboWarp, use https://packager.turbowarp.org/
