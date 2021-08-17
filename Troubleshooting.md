@@ -1,3 +1,7 @@
+# This page is outdated
+
+---
+
 If TurboWarp is unable to load, here are some steps you should take to try to fix the issue.
 
 ## It might take a while
